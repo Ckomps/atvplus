@@ -1,6 +1,5 @@
 import datetime
 import json
-import re
 import urllib.request
 from pathlib import Path
 
@@ -9,8 +8,65 @@ SOURCE_URL = (
     "Upcoming-and-Live-Sports-Data/main/Sports_data.json"
 )
 OUT_FILE = Path("data/football.json")
-PRE_LIVE_LEAD_MS = 5 * 60 * 1000
-DEFAULT_DURATION_MS = 120 * 60 * 1000
+
+DEFAULT_HEADERS = {
+    "http-user-agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0"
+    ),
+    "http-referrer": "https://abc123.com/",
+    "http-origin": "https://abc123.com/",
+}
+
+
+def detect_stream_type(url: str) -> str:
+    low = (url or "").lower()
+    if ".m3u8" in low or "/hls/" in low:
+        return "hls"
+    if ".mpd" in low or "/dash/" in low:
+        return "dash"
+    return "unknown"
+
+
+def transform_streams(raw_streams):
+    if not isinstance(raw_streams, list):
+        return []
+
+    out = []
+    for idx, s in enumerate(raw_streams, start=1):
+        if not isinstance(s, dict):
+            continue
+
+        ch_name = str(s.get("channel_name") or f"SERVER {idx}").strip()
+        url = str(s.get("stream_url") or "").strip()
+        stream_type = detect_stream_type(url)
+
+        # Contoh penyesuaian nama & CDN seperti permintaan Anda
+        if "DAZN" in ch_name.upper():
+            ch_name = f"{ch_name} - AQ"
+            url = url.replace("otte.live.fly.ww.aiv-cdn.net", "otte.cache.aiv-cdn.net")
+        elif "BEIN" in ch_name.upper():
+            ch_name = f"{ch_name} - AQ"
+
+        entry = {
+            "slot": idx,
+            "channel_name": ch_name,
+            "stream_type": stream_type,
+            "stream_url": url,
+        }
+
+        if s.get("kid"):
+            entry["kid"] = s["kid"]
+        if s.get("key"):
+            entry["key"] = s["key"]
+
+        # Tambahkan header default hanya untuk HLS atau stream yang butuh override
+        if stream_type == "hls" or "BEIN" in ch_name.upper():
+            entry["headers"] = dict(DEFAULT_HEADERS)
+
+        out.append(entry)
+    return out
 
 
 def extract_items(payload):
@@ -18,177 +74,73 @@ def extract_items(payload):
         return payload
     if isinstance(payload, dict):
         for key in ("data", "events", "matches", "sports", "items"):
-            val = payload.get(key)
-            if isinstance(val, list):
-                return val
+            if isinstance(payload.get(key), list):
+                return payload[key]
     return []
-
-
-def is_football(item: dict) -> bool:
-    val = item.get("Category")
-    return isinstance(val, str) and val.strip().lower() == "football"
-
-
-def first_non_empty(item: dict, keys):
-    for key in keys:
-        val = item.get(key)
-        if val is not None:
-            text = str(val).strip()
-            if text and text.lower() != "null":
-                return text
-    return ""
-
-
-def parse_epoch_ms(raw_value) -> int:
-    if raw_value is None:
-        return 0
-    if isinstance(raw_value, (int, float)):
-        val = int(raw_value)
-        return val * 1000 if val < 10_000_000_000 else val
-
-    text = str(raw_value).strip()
-    if not text:
-        return 0
-    if text.isdigit():
-        val = int(text)
-        return val * 1000 if val < 10_000_000_000 else val
-
-    try:
-        dt = datetime.datetime.fromisoformat(text.replace("Z", "+00:00"))
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=datetime.timezone.utc)
-        return int(dt.timestamp() * 1000)
-    except ValueError:
-        return 0
-
-
-def determine_status(raw_status: str, start_ms: int, end_ms: int, now_ms: int) -> str:
-    st = raw_status.lower()
-    if any(k in st for k in ("end", "finish", "ft", "full time", "completed", "selesai")):
-        return "ENDED"
-    if any(k in st for k in ("live", "playing", "in progress", "ht", "half time", "1h", "2h")):
-        return "LIVE"
-    if start_ms > 0:
-        effective_end = end_ms if end_ms > start_ms else start_ms + DEFAULT_DURATION_MS
-        if now_ms < start_ms - PRE_LIVE_LEAD_MS:
-            return "UPCOMING"
-        if now_ms <= effective_end:
-            return "LIVE"
-        return "ENDED"
-    return "UPCOMING"
-
-
-def write_output(obj: dict):
-    OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
-    OUT_FILE.write_text(json.dumps(obj, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 def main():
     now_dt = datetime.datetime.now(datetime.timezone.utc)
-    now_ms = int(now_dt.timestamp() * 1000)
+    req = urllib.request.Request(
+        SOURCE_URL,
+        headers={"User-Agent": "SmartTVPlus-FeedBot/1.0", "Accept": "application/json"},
+    )
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        payload = json.loads(resp.read().decode("utf-8"))
 
-    try:
-        req = urllib.request.Request(
-            SOURCE_URL,
-            headers={"User-Agent": "SmartTVPlus-FeedBot/1.0", "Accept": "application/json"},
-        )
-        with urllib.request.urlopen(req, timeout=20) as resp:
-            payload = json.loads(resp.read().decode("utf-8"))
+    items = extract_items(payload)
+    live, upcoming, ended, all_events = [], [], [], []
 
-        items = extract_items(payload)
-        live_list, upcoming_list, ended_list, all_events = [], [], [], []
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        if str(item.get("Category", "")).strip().lower() != "football":
+            continue
 
-        for idx, item in enumerate(items):
-            if not isinstance(item, dict) or not is_football(item):
-                continue
+        status = str(item.get("status", "UPCOMING")).strip().upper()
+        event_info = item.get("eventInfo") if isinstance(item.get("eventInfo"), dict) else {}
 
-            title = first_non_empty(item, ("Title", "title", "Match", "match", "Name", "name"))
-            if not title:
-                title = f"Football Event #{idx + 1}"
-
-            event_id = first_non_empty(item, ("Id", "id", "event_id")) or (
-                re.sub(r"[^a-zA-Z0-9]+", "-", title.lower()).strip("-")[:40]
-                or f"football-{idx + 1}"
-            )
-
-            raw_start = first_non_empty(item, ("StartTime", "start_time", "Time", "time", "Date", "date"))
-            raw_end = first_non_empty(item, ("EndTime", "end_time"))
-            start_ms = parse_epoch_ms(raw_start)
-            end_ms = parse_epoch_ms(raw_end)
-            if start_ms > 0 and end_ms <= start_ms:
-                end_ms = start_ms + DEFAULT_DURATION_MS
-
-            raw_status = first_non_empty(item, ("Status", "status", "State", "state"))
-            status = determine_status(raw_status, start_ms, end_ms, now_ms)
-            status_label = {"LIVE": "Live", "ENDED": "Selesai"}.get(status, "Akan datang")
-
-            stream_url = first_non_empty(item, ("StreamUrl", "stream_url", "Url", "url", "Link", "link")) or None
-            poster_url = first_non_empty(item, ("Poster", "poster", "Image", "image", "Thumbnail", "thumbnail")) or None
-
-            normalized = {
-                "id": event_id,
-                "title": title,
-                "category": "Football",
-                "status": status,
-                "statusLabel": status_label,
-                "posterUrl": poster_url,
-                "streamUrl": stream_url,
-                "startTimeRaw": raw_start or None,
-                "startTimeEpochMs": start_ms,
-                "endTimeEpochMs": end_ms,
-                "autoSwitch": status == "LIVE" and bool(stream_url),
-                "priority": 100 if status == "LIVE" else 50 if status == "UPCOMING" else 0,
-            }
-
-            all_events.append(normalized)
-            if status == "LIVE":
-                live_list.append(normalized)
-            elif status == "UPCOMING":
-                upcoming_list.append(normalized)
-            else:
-                ended_list.append(normalized)
-
-        upcoming_list.sort(key=lambda x: x["startTimeEpochMs"] if x["startTimeEpochMs"] > 0 else 9_999_999_999_999)
-        ended_list.sort(key=lambda x: x["startTimeEpochMs"], reverse=True)
-
-        write_output({
-            "source": SOURCE_URL,
-            "category": "Football",
-            "updatedAtUtc": now_dt.isoformat(),
-            "updatedAtEpochMs": now_ms,
-            "error": None,
-            "counts": {
-                "live": len(live_list),
-                "upcoming": len(upcoming_list),
-                "ended": len(ended_list),
-                "total": len(all_events),
+        normalized = {
+            "status": status,
+            "Category": "Football",
+            "event_name": item.get("event_name") or "",
+            "eventInfo": {
+                "teamA": event_info.get("teamA", ""),
+                "teamB": event_info.get("teamB", ""),
+                "teamAFlag": event_info.get("teamAFlag", ""),
+                "teamBFlag": event_info.get("teamBFlag", ""),
+                "eventName": event_info.get("eventName", ""),
+                "event_logo": event_info.get("event_logo", ""),
+                "startTime": event_info.get("startTime", ""),
             },
-            "live": live_list,
-            "upcoming": upcoming_list,
-            "ended": ended_list,
-            "events": live_list + upcoming_list + ended_list,
-        })
-        print(f"Football total={len(all_events)} (LIVE={len(live_list)}, UPCOMING={len(upcoming_list)}, ENDED={len(ended_list)})")
-    except Exception as exc:
-        existing = {}
-        if OUT_FILE.exists():
-            try:
-                existing = json.loads(OUT_FILE.read_text(encoding="utf-8"))
-            except Exception:
-                existing = {}
-        write_output({
-            "source": SOURCE_URL,
-            "category": "Football",
-            "updatedAtUtc": now_dt.isoformat(),
-            "updatedAtEpochMs": now_ms,
-            "error": str(exc),
-            "counts": existing.get("counts", {"live": 0, "upcoming": 0, "ended": 0, "total": 0}),
-            "live": existing.get("live", []),
-            "upcoming": existing.get("upcoming", []),
-            "ended": existing.get("ended", []),
-            "events": existing.get("events", []),
-        })
-        print(f"Fallback written due to error: {exc}")
+            "streams": transform_streams(item.get("streams")),
+        }
+
+        all_events.append(normalized)
+        if status == "LIVE":
+            live.append(normalized)
+        elif status in ("ENDED", "FT", "FINISHED"):
+            ended.append(normalized)
+        else:
+            upcoming.append(normalized)
+
+    output = {
+        "updatedAtUtc": now_dt.isoformat(),
+        "counts": {
+            "live": len(live),
+            "upcoming": len(upcoming),
+            "ended": len(ended),
+            "total": len(all_events),
+        },
+        "live": live,
+        "upcoming": upcoming,
+        "ended": ended,
+        "events": live + upcoming + ended,
+    }
+
+    OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
+    OUT_FILE.write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"Saved {len(all_events)} football events")
 
 
 if __name__ == "__main__":
