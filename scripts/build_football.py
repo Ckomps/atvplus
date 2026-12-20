@@ -11,11 +11,8 @@ SOURCE_URL = (
 MANUAL_FILE = Path("data/football_manual.json")
 OUT_FILE = Path("data/football.json")
 
-# Zona waktu WIB (UTC+7)
 WIB = datetime.timezone(datetime.timedelta(hours=7))
-# Sumber terlambat 1 jam dari WIB (berarti sumber = UTC+6), jadi +1 jam untuk menjadi WIB
 SOURCE_TO_WIB_OFFSET = datetime.timedelta(hours=1)
-# Estimasi durasi pertandingan jika endTime tidak ada di sumber (120 menit)
 DEFAULT_DURATION = datetime.timedelta(minutes=120)
 
 HEADER_KEYS = (
@@ -33,40 +30,51 @@ HEADER_KEYS = (
 )
 
 
-def parse_source_to_wib(raw_str: str):
-    """Parse string waktu sumber (mis. '2026-12-20 07:00:00 PM') dan ubah ke WIB (+1 jam)."""
+def _parse_dt_candidates(raw_str: str):
     if not raw_str:
         return None
     text = str(raw_str).strip()
     if not text or text.lower() == "null":
         return None
 
-    # Format umum dari Sports_data.json
+    cleaned = re.sub(r"\s+WIB$", "", text, flags=re.IGNORECASE).strip()
+
     for fmt in (
+        "%Y-%m-%d %H:%M",
+        "%Y-%m-%d %H:%M:%S",
         "%Y-%m-%d %I:%M:%S %p",
         "%Y-%m-%d %I:%M %p",
-        "%Y-%m-%d %H:%M:%S",
-        "%Y-%m-%d %H:%M",
-        "%d-%m-%Y %I:%M:%S %p",
         "%d-%m-%Y %H:%M:%S",
         "%d-%m-%Y %H:%M",
+        "%d-%m-%Y %I:%M:%S %p",
+        "%d-%m-%Y %I:%M %p",
     ):
         try:
-            dt_naive = datetime.datetime.strptime(text, fmt)
-            return (dt_naive + SOURCE_TO_WIB_OFFSET).replace(tzinfo=WIB)
+            return datetime.datetime.strptime(cleaned, fmt)
         except ValueError:
             continue
 
-    # Cadangan jika format ISO
     try:
-        dt = datetime.datetime.fromisoformat(text.replace("Z", "+00:00"))
-        if dt.tzinfo is None:
-            dt = (dt + SOURCE_TO_WIB_OFFSET).replace(tzinfo=WIB)
-        else:
-            dt = dt.astimezone(WIB)
-        return dt
+        dt = datetime.datetime.fromisoformat(cleaned.replace("Z", "+00:00"))
+        return dt.replace(tzinfo=None) if dt.tzinfo else dt
     except ValueError:
         return None
+
+
+def parse_source_to_wib(raw_str: str):
+    """Scraper: terlambat 1 jam dari WIB, jadi +1 jam."""
+    dt_naive = _parse_dt_candidates(raw_str)
+    if not dt_naive:
+        return None
+    return (dt_naive + SOURCE_TO_WIB_OFFSET).replace(tzinfo=WIB)
+
+
+def parse_manual_wib(raw_str: str):
+    """Manual JSON: sudah sesuai waktu WIB user, tanpa +1 jam."""
+    dt_naive = _parse_dt_candidates(raw_str)
+    if not dt_naive:
+        return None
+    return dt_naive.replace(tzinfo=WIB)
 
 
 def format_wib(dt):
@@ -190,23 +198,60 @@ def extract_items(payload):
     return []
 
 
-def build_event_info(base_info: dict, override_info: dict = None) -> dict:
+def build_event_info(
+    base_info: dict,
+    override_info: dict = None,
+    manual_only: bool = False,
+) -> dict:
     src = override_info or {}
-    raw_start = src.get("startTime") or base_info.get("startTime", "")
-    raw_end = src.get("endTime") or base_info.get("endTime", "")
 
-    start_dt = parse_source_to_wib(raw_start)
-    end_dt = parse_source_to_wib(raw_end)
+    if manual_only:
+        raw_start = src.get("startTime", "")
+        raw_end = src.get("endTime", "")
+        start_dt = parse_manual_wib(raw_start)
+        end_dt = parse_manual_wib(raw_end)
+    else:
+        has_manual_start = bool(str(src.get("startTime") or "").strip())
+        has_manual_end = bool(str(src.get("endTime") or "").strip())
+
+        raw_start = (
+            src.get("startTime")
+            if has_manual_start
+            else base_info.get("startTime", "")
+        )
+        raw_end = (
+            src.get("endTime")
+            if has_manual_end
+            else base_info.get("endTime", "")
+        )
+
+        start_dt = (
+            parse_manual_wib(raw_start)
+            if has_manual_start
+            else parse_source_to_wib(raw_start)
+        )
+        end_dt = (
+            parse_manual_wib(raw_end)
+            if has_manual_end
+            else parse_source_to_wib(raw_end)
+        )
 
     if start_dt and (not end_dt or end_dt <= start_dt):
         end_dt = start_dt + DEFAULT_DURATION
+
+    league_name = (
+        src.get("league_name")
+        or src.get("eventName")
+        or base_info.get("league_name")
+        or base_info.get("eventName", "")
+    )
 
     return {
         "teamA": src.get("teamA") or base_info.get("teamA", ""),
         "teamB": src.get("teamB") or base_info.get("teamB", ""),
         "teamAFlag": src.get("teamAFlag") or base_info.get("teamAFlag", ""),
         "teamBFlag": src.get("teamBFlag") or base_info.get("teamBFlag", ""),
-        "eventName": src.get("eventName") or base_info.get("eventName", ""),
+        "league_name": league_name,
         "event_logo": src.get("event_logo") or base_info.get("event_logo", ""),
         "startTime": format_wib(start_dt) if start_dt else raw_start,
         "endTime": format_wib(end_dt) if end_dt else raw_end,
@@ -232,10 +277,12 @@ def main():
     manual_by_key = {}
     for m in manual_events:
         info = m.get("eventInfo") if isinstance(m.get("eventInfo"), dict) else {}
-        key = normalize_key(
-            m.get("event_name")
+        base_title = (
+            m.get("title")
+            or m.get("event_name")
             or f"{info.get('teamA', '')} vs {info.get('teamB', '')}"
         )
+        key = normalize_key(base_title)
         if key:
             manual_by_key[key] = m
 
@@ -249,11 +296,12 @@ def main():
             continue
 
         info = item.get("eventInfo") if isinstance(item.get("eventInfo"), dict) else {}
-        event_name = str(
-            item.get("event_name")
+        event_title = str(
+            item.get("title")
+            or item.get("event_name")
             or f"{info.get('teamA', '')} vs {info.get('teamB', '')}"
         ).strip()
-        key = normalize_key(event_name)
+        key = normalize_key(event_title)
         manual = manual_by_key.get(key)
 
         scraped_streams = normalize_streams(item.get("streams"))
@@ -284,13 +332,19 @@ def main():
             or "UPCOMING"
         ).strip().upper()
 
+        final_title = (
+            (manual.get("title") if manual else None)
+            or (manual.get("event_name") if manual else None)
+            or event_title
+        )
+
         merged.append(
             {
                 "status": status,
                 "Category": "Football",
                 "source": source_tag,
-                "event_name": (manual.get("event_name") if manual else None) or event_name,
-                "eventInfo": build_event_info(info, m_info),
+                "title": final_title,
+                "eventInfo": build_event_info(info, m_info, manual_only=False),
                 "streams": final_streams,
             }
         )
@@ -299,14 +353,18 @@ def main():
         if key in matched_manual_keys:
             continue
         info = m.get("eventInfo") if isinstance(m.get("eventInfo"), dict) else {}
+        final_title = (
+            m.get("title")
+            or m.get("event_name")
+            or f"{info.get('teamA', '')} vs {info.get('teamB', '')}"
+        )
         merged.append(
             {
                 "status": str(m.get("status") or "UPCOMING").strip().upper(),
                 "Category": "Football",
                 "source": "manual_only",
-                "event_name": m.get("event_name")
-                or f"{info.get('teamA', '')} vs {info.get('teamB', '')}",
-                "eventInfo": build_event_info(info),
+                "title": final_title,
+                "eventInfo": build_event_info({}, info, manual_only=True),
                 "streams": normalize_streams(m.get("streams")),
             }
         )
