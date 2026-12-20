@@ -1,5 +1,5 @@
 {
-  "updatedAtUtc": "2026-12-20T14:47:27.527609+00:00",
+  "updatedAtWib": "2026-12-20T22:01:52.408792+07:00",
   "counts": {
     "live": 37,
     "upcoming": 34,
@@ -19,7 +19,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2826/image",
         "eventName": "LaLiga 2",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-20 07:00:00 PM"
+        "startTime": "2026-12-20 20:00 WIB",
+        "endTime": "2026-12-20 22:00 WIB",
+        "startTimeEpochMs": 1797771600000,
+        "endTimeEpochMs": 1797778800000
       },
       "streams": [
         {
@@ -44,7 +47,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/32/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-20 08:00:00 PM"
+        "startTime": "2026-12-20 21:00 WIB",
+        "endTime": "2026-12-20 23:00 WIB",
+        "startTimeEpochMs": 1797775200000,
+        "endTimeEpochMs": 1797782400000
       },
       "streams": [
         {
@@ -81,7 +87,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2951/image",
         "eventName": "VriendenLoterij Eredivisie",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-20 07:30:00 PM"
+        "startTime": "2026-12-20 20:30 WIB",
+        "endTime": "2026-12-20 22:30 WIB",
+        "startTimeEpochMs": 1797773400000,
+        "endTimeEpochMs": 1797780600000
       },
       "streams": [
         {
@@ -104,7 +113,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/1641/image",
         "eventName": "Coupe de France",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "2026-12-20 07:45:00 PM"
+        "startTime": "2026-12-20 20:45 WIB",
+        "endTime": "2026-12-20 22:45 WIB",
+        "startTimeEpochMs": 1797774300000,
+        "endTimeEpochMs": 1797781500000
       },
       "streams": [
         {
@@ -127,7 +139,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
         "eventName": "LaLiga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-20 09:15:00 PM"
+        "startTime": "2026-12-20 22:15 WIB",
+        "endTime": "2026-12-21 00:15 WIB",
+        "startTimeEpochMs": 1797779700000,
+        "endTimeEpochMs": 1797786900000
       },
       "streams": [
         {
@@ -150,7 +165,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2551/image",
         "eventName": "2. Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "2026-12-20 06:30:00 PM"
+        "startTime": "2026-12-20 19:30 WIB",
+        "endTime": "2026-12-20 21:30 WIB",
+        "startTimeEpochMs": 1797769800000,
+        "endTimeEpochMs": 1797777000000
       },
       "streams": [
         {
@@ -181,7 +199,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2955/image",
         "eventName": "VriendenLoterij Eredivisie",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-20 07:30:00 PM"
+        "startTime": "2026-12-20 20:30 WIB",
+        "endTime": "2026-12-20 22:30 WIB",
+        "startTimeEpochMs": 1797773400000,
+        "endTimeEpochMs": 1797780600000
       },
       "streams": [
         {
@@ -212,7 +233,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/48/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-20 08:00:00 PM"
+        "startTime": "2026-12-20 21:00 WIB",
+        "endTime": "2026-12-20 23:00 WIB",
+        "startTimeEpochMs": 1797775200000,
+        "endTimeEpochMs": 1797782400000
       },
       "streams": [
         {
@@ -257,7 +281,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2677/image",
         "eventName": "Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-20 08:30:00 PM"
+        "startTime": "2026-12-20 21:30 WIB",
+        "endTime": "2026-12-20 23:30 WIB",
+        "startTimeEpochMs": 1797777000000,
+        "endTimeEpochMs": 1797784200000
       },
       "streams": [
         {
@@ -294,7 +321,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2675/image",
         "eventName": "2. Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "2026-12-20 06:30:00 PM"
+        "startTime": "2026-12-20 19:30 WIB",
+        "endTime": "2026-12-20 21:30 WIB",
+        "startTimeEpochMs": 1797769800000,
+        "endTimeEpochMs": 1797777000000
       },
       "streams": [
         {
@@ -325,7 +355,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2557/image",
         "eventName": "2. Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "2026-12-20 06:30:00 PM"
+        "startTime": "2026-12-20 19:30 WIB",
+        "endTime": "2026-12-20 21:30 WIB",
+        "startTimeEpochMs": 1797769800000,
+        "endTimeEpochMs": 1797777000000
       },
       "streams": [
         {
@@ -356,7 +389,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
         "eventName": "Indian Super League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "startTime": "2026-12-20 08:00:00 PM"
+        "startTime": "2026-12-20 21:00 WIB",
+        "endTime": "2026-12-20 23:00 WIB",
+        "startTimeEpochMs": 1797775200000,
+        "endTimeEpochMs": 1797782400000
       },
       "streams": [
         {
@@ -397,7 +433,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/234204/image",
         "eventName": "Women's Super League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-        "startTime": "2026-12-20 08:00:00 PM"
+        "startTime": "2026-12-20 21:00 WIB",
+        "endTime": "2026-12-20 23:00 WIB",
+        "startTimeEpochMs": 1797775200000,
+        "endTimeEpochMs": 1797782400000
       },
       "streams": [
         {
@@ -428,7 +467,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/1675/image",
         "eventName": "Coupe de France",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "2026-12-20 07:45:00 PM"
+        "startTime": "2026-12-20 20:45 WIB",
+        "endTime": "2026-12-20 22:45 WIB",
+        "startTimeEpochMs": 1797774300000,
+        "endTimeEpochMs": 1797781500000
       },
       "streams": []
     },
@@ -444,7 +486,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/273547/image",
         "eventName": "Women's Super League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-        "startTime": "2026-12-20 08:30:00 PM"
+        "startTime": "2026-12-20 21:30 WIB",
+        "endTime": "2026-12-20 23:30 WIB",
+        "startTimeEpochMs": 1797777000000,
+        "endTimeEpochMs": 1797784200000
       },
       "streams": [
         {
@@ -483,7 +528,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3014/image",
         "eventName": "Liga Portugal Betclic",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "startTime": "2026-12-20 09:30:00 PM"
+        "startTime": "2026-12-20 22:30 WIB",
+        "endTime": "2026-12-21 00:30 WIB",
+        "startTimeEpochMs": 1797780600000,
+        "endTimeEpochMs": 1797787800000
       },
       "streams": [
         {
@@ -506,7 +554,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/1657/image",
         "eventName": "Coupe de France",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "2026-12-20 07:45:00 PM"
+        "startTime": "2026-12-20 20:45 WIB",
+        "endTime": "2026-12-20 22:45 WIB",
+        "startTimeEpochMs": 1797774300000,
+        "endTimeEpochMs": 1797781500000
       },
       "streams": []
     },
@@ -522,7 +573,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2353/image",
         "eventName": "Scottish Premiership",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-        "startTime": "2026-12-20 08:30:00 PM"
+        "startTime": "2026-12-20 21:30 WIB",
+        "endTime": "2026-12-20 23:30 WIB",
+        "startTimeEpochMs": 1797777000000,
+        "endTimeEpochMs": 1797784200000
       },
       "streams": [
         {
@@ -561,7 +615,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2830/image",
         "eventName": "LaLiga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-20 07:00:00 PM"
+        "startTime": "2026-12-20 20:00 WIB",
+        "endTime": "2026-12-20 22:00 WIB",
+        "startTimeEpochMs": 1797771600000,
+        "endTimeEpochMs": 1797778800000
       },
       "streams": [
         {
@@ -614,7 +671,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/1658/image",
         "eventName": "Coupe de France",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "2026-12-20 07:45:00 PM"
+        "startTime": "2026-12-20 20:45 WIB",
+        "endTime": "2026-12-20 22:45 WIB",
+        "startTimeEpochMs": 1797774300000,
+        "endTimeEpochMs": 1797781500000
       },
       "streams": [
         {
@@ -637,7 +697,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/5138/image",
         "eventName": "Trendyol Süper Lig",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "2026-12-20 07:00:00 PM"
+        "startTime": "2026-12-20 20:00 WIB",
+        "endTime": "2026-12-20 22:00 WIB",
+        "startTimeEpochMs": 1797771600000,
+        "endTimeEpochMs": 1797778800000
       },
       "streams": [
         {
@@ -660,7 +723,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-20 08:00:00 PM"
+        "startTime": "2026-12-20 21:00 WIB",
+        "endTime": "2026-12-20 23:00 WIB",
+        "startTimeEpochMs": 1797775200000,
+        "endTimeEpochMs": 1797782400000
       },
       "streams": [
         {
@@ -721,7 +787,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2851/image",
         "eventName": "LaLiga 2",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-20 09:15:00 PM"
+        "startTime": "2026-12-20 22:15 WIB",
+        "endTime": "2026-12-21 00:15 WIB",
+        "startTimeEpochMs": 1797779700000,
+        "endTimeEpochMs": 1797786900000
       },
       "streams": [
         {
@@ -744,7 +813,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2719/image",
         "eventName": "Serie A",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "2026-12-20 08:00:00 PM"
+        "startTime": "2026-12-20 21:00 WIB",
+        "endTime": "2026-12-20 23:00 WIB",
+        "startTimeEpochMs": 1797775200000,
+        "endTimeEpochMs": 1797782400000
       },
       "streams": [
         {
@@ -821,7 +893,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/1643/image",
         "eventName": "Coupe de France",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "2026-12-20 07:45:00 PM"
+        "startTime": "2026-12-20 20:45 WIB",
+        "endTime": "2026-12-20 22:45 WIB",
+        "startTimeEpochMs": 1797774300000,
+        "endTimeEpochMs": 1797781500000
       },
       "streams": [
         {
@@ -844,7 +919,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2729/image",
         "eventName": "Serie A",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "2026-12-20 08:00:00 PM"
+        "startTime": "2026-12-20 21:00 WIB",
+        "endTime": "2026-12-20 23:00 WIB",
+        "startTimeEpochMs": 1797775200000,
+        "endTimeEpochMs": 1797782400000
       },
       "streams": [
         {
@@ -921,7 +999,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/66766/image",
         "eventName": "Women's Super League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-        "startTime": "2026-12-20 08:00:00 PM"
+        "startTime": "2026-12-20 21:00 WIB",
+        "endTime": "2026-12-20 23:00 WIB",
+        "startTimeEpochMs": 1797775200000,
+        "endTimeEpochMs": 1797782400000
       },
       "streams": [
         {
@@ -952,7 +1033,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2557/image",
         "eventName": "2. Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "2026-12-20 06:30:00 PM"
+        "startTime": "2026-12-20 19:30 WIB",
+        "endTime": "2026-12-20 21:30 WIB",
+        "startTimeEpochMs": 1797769800000,
+        "endTimeEpochMs": 1797777000000
       },
       "streams": [
         {
@@ -977,7 +1061,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2551/image",
         "eventName": "2. Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "2026-12-20 06:30:00 PM"
+        "startTime": "2026-12-20 19:30 WIB",
+        "endTime": "2026-12-20 21:30 WIB",
+        "startTimeEpochMs": 1797769800000,
+        "endTimeEpochMs": 1797777000000
       },
       "streams": [
         {
@@ -1002,7 +1089,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2675/image",
         "eventName": "2. Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "2026-12-20 06:30:00 PM"
+        "startTime": "2026-12-20 19:30 WIB",
+        "endTime": "2026-12-20 21:30 WIB",
+        "startTimeEpochMs": 1797769800000,
+        "endTimeEpochMs": 1797777000000
       },
       "streams": [
         {
@@ -1027,7 +1117,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2826/image",
         "eventName": "LaLiga 2",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-20 07:00:00 PM"
+        "startTime": "2026-12-20 20:00 WIB",
+        "endTime": "2026-12-20 22:00 WIB",
+        "startTimeEpochMs": 1797771600000,
+        "endTimeEpochMs": 1797778800000
       },
       "streams": [
         {
@@ -1052,7 +1145,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2830/image",
         "eventName": "LaLiga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-20 07:00:00 PM"
+        "startTime": "2026-12-20 20:00 WIB",
+        "endTime": "2026-12-20 22:00 WIB",
+        "startTimeEpochMs": 1797771600000,
+        "endTimeEpochMs": 1797778800000
       },
       "streams": [
         {
@@ -1093,7 +1189,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/5138/image",
         "eventName": "Trendyol Süper Lig",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "2026-12-20 07:00:00 PM"
+        "startTime": "2026-12-20 20:00 WIB",
+        "endTime": "2026-12-20 22:00 WIB",
+        "startTimeEpochMs": 1797771600000,
+        "endTimeEpochMs": 1797778800000
       },
       "streams": []
     },
@@ -1109,7 +1208,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2955/image",
         "eventName": "VriendenLoterij Eredivisie",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-20 07:30:00 PM"
+        "startTime": "2026-12-20 20:30 WIB",
+        "endTime": "2026-12-20 22:30 WIB",
+        "startTimeEpochMs": 1797773400000,
+        "endTimeEpochMs": 1797780600000
       },
       "streams": [
         {
@@ -1134,7 +1236,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2951/image",
         "eventName": "VriendenLoterij Eredivisie",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-20 07:30:00 PM"
+        "startTime": "2026-12-20 20:30 WIB",
+        "endTime": "2026-12-20 22:30 WIB",
+        "startTimeEpochMs": 1797773400000,
+        "endTimeEpochMs": 1797780600000
       },
       "streams": []
     },
@@ -1150,7 +1255,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/32/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-20 08:00:00 PM"
+        "startTime": "2026-12-20 21:00 WIB",
+        "endTime": "2026-12-20 23:00 WIB",
+        "startTimeEpochMs": 1797775200000,
+        "endTimeEpochMs": 1797782400000
       },
       "streams": [
         {
@@ -1175,7 +1283,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/48/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-20 08:00:00 PM"
+        "startTime": "2026-12-20 21:00 WIB",
+        "endTime": "2026-12-20 23:00 WIB",
+        "startTimeEpochMs": 1797775200000,
+        "endTimeEpochMs": 1797782400000
       },
       "streams": [
         {
@@ -1210,7 +1321,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/269199/image",
         "eventName": "Saudi Super Cup",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",
-        "startTime": "2026-12-20 10:00:00 PM"
+        "startTime": "2026-12-20 23:00 WIB",
+        "endTime": "2026-12-21 01:00 WIB",
+        "startTimeEpochMs": 1797782400000,
+        "endTimeEpochMs": 1797789600000
       },
       "streams": [
         {
@@ -1233,7 +1347,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2846/image",
         "eventName": "LaLiga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-20 11:30:00 PM"
+        "startTime": "2026-12-21 00:30 WIB",
+        "endTime": "2026-12-21 02:30 WIB",
+        "startTimeEpochMs": 1797787800000,
+        "endTimeEpochMs": 1797795000000
       },
       "streams": [
         {
@@ -1256,7 +1373,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/4488/image",
         "eventName": "LaLiga 2",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-20 11:30:00 PM"
+        "startTime": "2026-12-21 00:30 WIB",
+        "endTime": "2026-12-21 02:30 WIB",
+        "startTimeEpochMs": 1797787800000,
+        "endTimeEpochMs": 1797795000000
       },
       "streams": [
         {
@@ -1279,7 +1399,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/35/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-20 10:30:00 PM"
+        "startTime": "2026-12-20 23:30 WIB",
+        "endTime": "2026-12-21 01:30 WIB",
+        "startTimeEpochMs": 1797784200000,
+        "endTimeEpochMs": 1797791400000
       },
       "streams": [
         {
@@ -1302,7 +1425,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2714/image",
         "eventName": "Serie A",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "2026-12-21 01:45:00 AM"
+        "startTime": "2026-12-21 02:45 WIB",
+        "endTime": "2026-12-21 04:45 WIB",
+        "startTimeEpochMs": 1797795900000,
+        "endTimeEpochMs": 1797803100000
       },
       "streams": [
         {
@@ -1325,7 +1451,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3064/image",
         "eventName": "Trendyol Süper Lig",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "2026-12-20 10:00:00 PM"
+        "startTime": "2026-12-20 23:00 WIB",
+        "endTime": "2026-12-21 01:00 WIB",
+        "startTimeEpochMs": 1797782400000,
+        "endTimeEpochMs": 1797789600000
       },
       "streams": [
         {
@@ -1348,7 +1477,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/33779/image",
         "eventName": "LaLiga 2",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-21 02:00:00 AM"
+        "startTime": "2026-12-21 03:00 WIB",
+        "endTime": "2026-12-21 05:00 WIB",
+        "startTimeEpochMs": 1797796800000,
+        "endTimeEpochMs": 1797804000000
       },
       "streams": [
         {
@@ -1371,7 +1503,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2829/image",
         "eventName": "LaLiga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-21 02:00:00 AM"
+        "startTime": "2026-12-21 03:00 WIB",
+        "endTime": "2026-12-21 05:00 WIB",
+        "startTimeEpochMs": 1797796800000,
+        "endTimeEpochMs": 1797804000000
       },
       "streams": [
         {
@@ -1394,7 +1529,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3007/image",
         "eventName": "Liga Portugal Betclic",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "startTime": "2026-12-21 12:00:00 AM"
+        "startTime": "2026-12-21 01:00 WIB",
+        "endTime": "2026-12-21 03:00 WIB",
+        "startTimeEpochMs": 1797789600000,
+        "endTimeEpochMs": 1797796800000
       },
       "streams": [
         {
@@ -1417,7 +1555,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2953/image",
         "eventName": "VriendenLoterij Eredivisie",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-20 09:45:00 PM"
+        "startTime": "2026-12-20 22:45 WIB",
+        "endTime": "2026-12-21 00:45 WIB",
+        "startTimeEpochMs": 1797781500000,
+        "endTimeEpochMs": 1797788700000
       },
       "streams": [
         {
@@ -1440,7 +1581,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2695/image",
         "eventName": "Serie A",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "2026-12-20 11:00:00 PM"
+        "startTime": "2026-12-21 00:00 WIB",
+        "endTime": "2026-12-21 02:00 WIB",
+        "startTimeEpochMs": 1797786000000,
+        "endTimeEpochMs": 1797793200000
       },
       "streams": [
         {
@@ -1463,7 +1607,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2849/image",
         "eventName": "LaLiga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-20 11:30:00 PM"
+        "startTime": "2026-12-21 00:30 WIB",
+        "endTime": "2026-12-21 02:30 WIB",
+        "startTimeEpochMs": 1797787800000,
+        "endTimeEpochMs": 1797795000000
       },
       "streams": [
         {
@@ -1486,7 +1633,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/5966/image",
         "eventName": "A-League Men",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-        "startTime": "2026-12-21 02:00:00 PM"
+        "startTime": "2026-12-21 15:00 WIB",
+        "endTime": "2026-12-21 17:00 WIB",
+        "startTimeEpochMs": 1797840000000,
+        "endTimeEpochMs": 1797847200000
       },
       "streams": [
         {
@@ -1509,7 +1659,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2971/image",
         "eventName": "VriendenLoterij Eredivisie",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-21 01:00:00 AM"
+        "startTime": "2026-12-21 02:00 WIB",
+        "endTime": "2026-12-21 04:00 WIB",
+        "startTimeEpochMs": 1797793200000,
+        "endTimeEpochMs": 1797800400000
       },
       "streams": [
         {
@@ -1532,7 +1685,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3009/image",
         "eventName": "Liga Portugal Betclic",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "startTime": "2026-12-21 02:30:00 AM"
+        "startTime": "2026-12-21 03:30 WIB",
+        "endTime": "2026-12-21 05:30 WIB",
+        "startTimeEpochMs": 1797798600000,
+        "endTimeEpochMs": 1797805800000
       },
       "streams": [
         {
@@ -1555,7 +1711,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2527/image",
         "eventName": "Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-21 12:30:00 AM"
+        "startTime": "2026-12-21 01:30 WIB",
+        "endTime": "2026-12-21 03:30 WIB",
+        "startTimeEpochMs": 1797791400000,
+        "endTimeEpochMs": 1797798600000
       },
       "streams": [
         {
@@ -1578,7 +1737,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2845/image",
         "eventName": "LaLiga 2",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-20 11:30:00 PM"
+        "startTime": "2026-12-21 00:30 WIB",
+        "endTime": "2026-12-21 02:30 WIB",
+        "startTimeEpochMs": 1797787800000,
+        "endTimeEpochMs": 1797795000000
       },
       "streams": [
         {
@@ -1601,7 +1763,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2569/image",
         "eventName": "Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-20 10:30:00 PM"
+        "startTime": "2026-12-20 23:30 WIB",
+        "endTime": "2026-12-21 01:30 WIB",
+        "startTimeEpochMs": 1797784200000,
+        "endTimeEpochMs": 1797791400000
       },
       "streams": [
         {
@@ -1624,7 +1789,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2677/image",
         "eventName": "Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-20 08:30:00 PM"
+        "startTime": "2026-12-20 21:30 WIB",
+        "endTime": "2026-12-20 23:30 WIB",
+        "startTimeEpochMs": 1797777000000,
+        "endTimeEpochMs": 1797784200000
       },
       "streams": [
         {
@@ -1647,7 +1815,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2851/image",
         "eventName": "LaLiga 2",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-20 09:15:00 PM"
+        "startTime": "2026-12-20 22:15 WIB",
+        "endTime": "2026-12-21 00:15 WIB",
+        "startTimeEpochMs": 1797779700000,
+        "endTimeEpochMs": 1797786900000
       },
       "streams": []
     },
@@ -1663,7 +1834,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
         "eventName": "LaLiga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-20 09:15:00 PM"
+        "startTime": "2026-12-20 22:15 WIB",
+        "endTime": "2026-12-21 00:15 WIB",
+        "startTimeEpochMs": 1797779700000,
+        "endTimeEpochMs": 1797786900000
       },
       "streams": []
     },
@@ -1679,7 +1853,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2953/image",
         "eventName": "VriendenLoterij Eredivisie",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-20 09:45:00 PM"
+        "startTime": "2026-12-20 22:45 WIB",
+        "endTime": "2026-12-21 00:45 WIB",
+        "startTimeEpochMs": 1797781500000,
+        "endTimeEpochMs": 1797788700000
       },
       "streams": []
     },
@@ -1695,7 +1872,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3064/image",
         "eventName": "Trendyol Süper Lig",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "2026-12-20 10:00:00 PM"
+        "startTime": "2026-12-20 23:00 WIB",
+        "endTime": "2026-12-21 01:00 WIB",
+        "startTimeEpochMs": 1797782400000,
+        "endTimeEpochMs": 1797789600000
       },
       "streams": []
     },
@@ -1711,7 +1891,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2569/image",
         "eventName": "Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-20 10:30:00 PM"
+        "startTime": "2026-12-20 23:30 WIB",
+        "endTime": "2026-12-21 01:30 WIB",
+        "startTimeEpochMs": 1797784200000,
+        "endTimeEpochMs": 1797791400000
       },
       "streams": []
     },
@@ -1727,7 +1910,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/35/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-20 10:30:00 PM"
+        "startTime": "2026-12-20 23:30 WIB",
+        "endTime": "2026-12-21 01:30 WIB",
+        "startTimeEpochMs": 1797784200000,
+        "endTimeEpochMs": 1797791400000
       },
       "streams": []
     },
@@ -1743,7 +1929,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2846/image",
         "eventName": "LaLiga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-20 11:30:00 PM"
+        "startTime": "2026-12-21 00:30 WIB",
+        "endTime": "2026-12-21 02:30 WIB",
+        "startTimeEpochMs": 1797787800000,
+        "endTimeEpochMs": 1797795000000
       },
       "streams": []
     },
@@ -1759,7 +1948,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/4488/image",
         "eventName": "LaLiga 2",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-20 11:30:00 PM"
+        "startTime": "2026-12-21 00:30 WIB",
+        "endTime": "2026-12-21 02:30 WIB",
+        "startTimeEpochMs": 1797787800000,
+        "endTimeEpochMs": 1797795000000
       },
       "streams": []
     },
@@ -1775,7 +1967,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2849/image",
         "eventName": "LaLiga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-20 11:30:00 PM"
+        "startTime": "2026-12-21 00:30 WIB",
+        "endTime": "2026-12-21 02:30 WIB",
+        "startTimeEpochMs": 1797787800000,
+        "endTimeEpochMs": 1797795000000
       },
       "streams": []
     },
@@ -1791,7 +1986,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2845/image",
         "eventName": "LaLiga 2",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-20 11:30:00 PM"
+        "startTime": "2026-12-21 00:30 WIB",
+        "endTime": "2026-12-21 02:30 WIB",
+        "startTimeEpochMs": 1797787800000,
+        "endTimeEpochMs": 1797795000000
       },
       "streams": []
     },
@@ -1807,7 +2005,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2527/image",
         "eventName": "Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-21 12:30:00 AM"
+        "startTime": "2026-12-21 01:30 WIB",
+        "endTime": "2026-12-21 03:30 WIB",
+        "startTimeEpochMs": 1797791400000,
+        "endTimeEpochMs": 1797798600000
       },
       "streams": []
     },
@@ -1823,7 +2024,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2971/image",
         "eventName": "VriendenLoterij Eredivisie",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-21 01:00:00 AM"
+        "startTime": "2026-12-21 02:00 WIB",
+        "endTime": "2026-12-21 04:00 WIB",
+        "startTimeEpochMs": 1797793200000,
+        "endTimeEpochMs": 1797800400000
       },
       "streams": []
     },
@@ -1839,7 +2043,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2714/image",
         "eventName": "Serie A",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "2026-12-21 01:45:00 AM"
+        "startTime": "2026-12-21 02:45 WIB",
+        "endTime": "2026-12-21 04:45 WIB",
+        "startTimeEpochMs": 1797795900000,
+        "endTimeEpochMs": 1797803100000
       },
       "streams": []
     },
@@ -1855,7 +2062,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/33779/image",
         "eventName": "LaLiga 2",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-21 02:00:00 AM"
+        "startTime": "2026-12-21 03:00 WIB",
+        "endTime": "2026-12-21 05:00 WIB",
+        "startTimeEpochMs": 1797796800000,
+        "endTimeEpochMs": 1797804000000
       },
       "streams": []
     },
@@ -1871,7 +2081,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2829/image",
         "eventName": "LaLiga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-21 02:00:00 AM"
+        "startTime": "2026-12-21 03:00 WIB",
+        "endTime": "2026-12-21 05:00 WIB",
+        "startTimeEpochMs": 1797796800000,
+        "endTimeEpochMs": 1797804000000
       },
       "streams": []
     }
@@ -1889,7 +2102,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2352/image",
         "eventName": "Scottish Premiership",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-        "startTime": "2026-12-20 06:00:00 PM"
+        "startTime": "2026-12-20 19:00 WIB",
+        "endTime": "2026-12-20 21:00 WIB",
+        "startTimeEpochMs": 1797768000000,
+        "endTimeEpochMs": 1797775200000
       },
       "streams": [
         {
@@ -1928,7 +2144,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2934/image",
         "eventName": "A-League Men",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-        "startTime": "2026-12-20 02:00:00 PM"
+        "startTime": "2026-12-20 15:00 WIB",
+        "endTime": "2026-12-20 17:00 WIB",
+        "startTimeEpochMs": 1797753600000,
+        "endTimeEpochMs": 1797760800000
       },
       "streams": [
         {
@@ -1953,7 +2172,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
         "eventName": "Bundesliga Conference",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-19 08:25:00 PM"
+        "startTime": "2026-12-19 21:25 WIB",
+        "endTime": "2026-12-19 23:25 WIB",
+        "startTimeEpochMs": 1797690300000,
+        "endTimeEpochMs": 1797697500000
       },
       "streams": [
         {
@@ -1986,7 +2208,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/26243/image",
         "eventName": "Women's Super League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-        "startTime": "2026-12-20 06:00:00 PM"
+        "startTime": "2026-12-20 19:00 WIB",
+        "endTime": "2026-12-20 21:00 WIB",
+        "startTimeEpochMs": 1797768000000,
+        "endTimeEpochMs": 1797775200000
       },
       "streams": [
         {
@@ -2017,7 +2242,10 @@
         "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBQuK9f83R-ZR8UuTd9cAuDw0iRlnsA6BktkcSzGtkUarFGjxrwrz87NJ6TgcU5c6uDEYC1rGahGofzkMFFfABHpeLggTOmsG3xQDknM3OjWLgdPBfdDFm0dIEXNUp5tYg_wfLREEuE92_3wUz7Kd-kuJtX8aohww70b_xJA0eGKVVPdPUkdXPTUC-xUA/s1600/1000027519.png",
         "eventName": "EPL GOAL RUSH",
         "event_logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBQuK9f83R-ZR8UuTd9cAuDw0iRlnsA6BktkcSzGtkUarFGjxrwrz87NJ6TgcU5c6uDEYC1rGahGofzkMFFfABHpeLggTOmsG3xQDknM3OjWLgdPBfdDFm0dIEXNUp5tYg_wfLREEuE92_3wUz7Kd-kuJtX8aohww70b_xJA0eGKVVPdPUkdXPTUC-xUA/s1600/1000027519.png",
-        "startTime": "2026-12-05 08:55:00 PM"
+        "startTime": "2026-12-05 21:55 WIB",
+        "endTime": "2026-12-05 23:55 WIB",
+        "startTimeEpochMs": 1796482500000,
+        "endTimeEpochMs": 1796489700000
       },
       "streams": [
         {
@@ -2058,7 +2286,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2685/image",
         "eventName": "Serie A",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "2026-12-20 05:30:00 PM"
+        "startTime": "2026-12-20 18:30 WIB",
+        "endTime": "2026-12-20 20:30 WIB",
+        "startTimeEpochMs": 1797766200000,
+        "endTimeEpochMs": 1797773400000
       },
       "streams": [
         {
@@ -2127,7 +2358,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/77629/image",
         "eventName": "Trendyol Süper Lig",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "2026-12-20 04:30:00 PM"
+        "startTime": "2026-12-20 17:30 WIB",
+        "endTime": "2026-12-20 19:30 WIB",
+        "startTimeEpochMs": 1797762600000,
+        "endTimeEpochMs": 1797769800000
       },
       "streams": [
         {
@@ -2150,7 +2384,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/36704/image",
         "eventName": "Women's Super League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-        "startTime": "2026-12-20 06:00:00 PM"
+        "startTime": "2026-12-20 19:00 WIB",
+        "endTime": "2026-12-20 21:00 WIB",
+        "startTimeEpochMs": 1797768000000,
+        "endTimeEpochMs": 1797775200000
       },
       "streams": [
         {
@@ -2181,7 +2418,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2966/image",
         "eventName": "VriendenLoterij Eredivisie",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-20 05:15:00 PM"
+        "startTime": "2026-12-20 18:15 WIB",
+        "endTime": "2026-12-20 20:15 WIB",
+        "startTimeEpochMs": 1797765300000,
+        "endTimeEpochMs": 1797772500000
       },
       "streams": [
         {
@@ -2204,7 +2444,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
         "eventName": "UCL Golazo Show",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-        "startTime": "2026-12-17 02:00:00 AM"
+        "startTime": "2026-12-17 03:00 WIB",
+        "endTime": "2026-12-17 05:00 WIB",
+        "startTimeEpochMs": 1797451200000,
+        "endTimeEpochMs": 1797458400000
       },
       "streams": [
         {
@@ -2253,7 +2496,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2826/image",
         "eventName": "LaLiga 2",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-20 07:00:00 PM"
+        "startTime": "2026-12-20 20:00 WIB",
+        "endTime": "2026-12-20 22:00 WIB",
+        "startTimeEpochMs": 1797771600000,
+        "endTimeEpochMs": 1797778800000
       },
       "streams": [
         {
@@ -2278,7 +2524,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/32/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-20 08:00:00 PM"
+        "startTime": "2026-12-20 21:00 WIB",
+        "endTime": "2026-12-20 23:00 WIB",
+        "startTimeEpochMs": 1797775200000,
+        "endTimeEpochMs": 1797782400000
       },
       "streams": [
         {
@@ -2315,7 +2564,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2951/image",
         "eventName": "VriendenLoterij Eredivisie",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-20 07:30:00 PM"
+        "startTime": "2026-12-20 20:30 WIB",
+        "endTime": "2026-12-20 22:30 WIB",
+        "startTimeEpochMs": 1797773400000,
+        "endTimeEpochMs": 1797780600000
       },
       "streams": [
         {
@@ -2338,7 +2590,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/1641/image",
         "eventName": "Coupe de France",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "2026-12-20 07:45:00 PM"
+        "startTime": "2026-12-20 20:45 WIB",
+        "endTime": "2026-12-20 22:45 WIB",
+        "startTimeEpochMs": 1797774300000,
+        "endTimeEpochMs": 1797781500000
       },
       "streams": [
         {
@@ -2361,7 +2616,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
         "eventName": "LaLiga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-20 09:15:00 PM"
+        "startTime": "2026-12-20 22:15 WIB",
+        "endTime": "2026-12-21 00:15 WIB",
+        "startTimeEpochMs": 1797779700000,
+        "endTimeEpochMs": 1797786900000
       },
       "streams": [
         {
@@ -2384,7 +2642,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2551/image",
         "eventName": "2. Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "2026-12-20 06:30:00 PM"
+        "startTime": "2026-12-20 19:30 WIB",
+        "endTime": "2026-12-20 21:30 WIB",
+        "startTimeEpochMs": 1797769800000,
+        "endTimeEpochMs": 1797777000000
       },
       "streams": [
         {
@@ -2415,7 +2676,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2955/image",
         "eventName": "VriendenLoterij Eredivisie",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-20 07:30:00 PM"
+        "startTime": "2026-12-20 20:30 WIB",
+        "endTime": "2026-12-20 22:30 WIB",
+        "startTimeEpochMs": 1797773400000,
+        "endTimeEpochMs": 1797780600000
       },
       "streams": [
         {
@@ -2446,7 +2710,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/48/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-20 08:00:00 PM"
+        "startTime": "2026-12-20 21:00 WIB",
+        "endTime": "2026-12-20 23:00 WIB",
+        "startTimeEpochMs": 1797775200000,
+        "endTimeEpochMs": 1797782400000
       },
       "streams": [
         {
@@ -2491,7 +2758,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2677/image",
         "eventName": "Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-20 08:30:00 PM"
+        "startTime": "2026-12-20 21:30 WIB",
+        "endTime": "2026-12-20 23:30 WIB",
+        "startTimeEpochMs": 1797777000000,
+        "endTimeEpochMs": 1797784200000
       },
       "streams": [
         {
@@ -2528,7 +2798,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2675/image",
         "eventName": "2. Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "2026-12-20 06:30:00 PM"
+        "startTime": "2026-12-20 19:30 WIB",
+        "endTime": "2026-12-20 21:30 WIB",
+        "startTimeEpochMs": 1797769800000,
+        "endTimeEpochMs": 1797777000000
       },
       "streams": [
         {
@@ -2559,7 +2832,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2557/image",
         "eventName": "2. Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "2026-12-20 06:30:00 PM"
+        "startTime": "2026-12-20 19:30 WIB",
+        "endTime": "2026-12-20 21:30 WIB",
+        "startTimeEpochMs": 1797769800000,
+        "endTimeEpochMs": 1797777000000
       },
       "streams": [
         {
@@ -2590,7 +2866,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
         "eventName": "Indian Super League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-        "startTime": "2026-12-20 08:00:00 PM"
+        "startTime": "2026-12-20 21:00 WIB",
+        "endTime": "2026-12-20 23:00 WIB",
+        "startTimeEpochMs": 1797775200000,
+        "endTimeEpochMs": 1797782400000
       },
       "streams": [
         {
@@ -2631,7 +2910,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/234204/image",
         "eventName": "Women's Super League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-        "startTime": "2026-12-20 08:00:00 PM"
+        "startTime": "2026-12-20 21:00 WIB",
+        "endTime": "2026-12-20 23:00 WIB",
+        "startTimeEpochMs": 1797775200000,
+        "endTimeEpochMs": 1797782400000
       },
       "streams": [
         {
@@ -2662,7 +2944,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/1675/image",
         "eventName": "Coupe de France",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "2026-12-20 07:45:00 PM"
+        "startTime": "2026-12-20 20:45 WIB",
+        "endTime": "2026-12-20 22:45 WIB",
+        "startTimeEpochMs": 1797774300000,
+        "endTimeEpochMs": 1797781500000
       },
       "streams": []
     },
@@ -2678,7 +2963,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/273547/image",
         "eventName": "Women's Super League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-        "startTime": "2026-12-20 08:30:00 PM"
+        "startTime": "2026-12-20 21:30 WIB",
+        "endTime": "2026-12-20 23:30 WIB",
+        "startTimeEpochMs": 1797777000000,
+        "endTimeEpochMs": 1797784200000
       },
       "streams": [
         {
@@ -2717,7 +3005,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3014/image",
         "eventName": "Liga Portugal Betclic",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "startTime": "2026-12-20 09:30:00 PM"
+        "startTime": "2026-12-20 22:30 WIB",
+        "endTime": "2026-12-21 00:30 WIB",
+        "startTimeEpochMs": 1797780600000,
+        "endTimeEpochMs": 1797787800000
       },
       "streams": [
         {
@@ -2740,7 +3031,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/1657/image",
         "eventName": "Coupe de France",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "2026-12-20 07:45:00 PM"
+        "startTime": "2026-12-20 20:45 WIB",
+        "endTime": "2026-12-20 22:45 WIB",
+        "startTimeEpochMs": 1797774300000,
+        "endTimeEpochMs": 1797781500000
       },
       "streams": []
     },
@@ -2756,7 +3050,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2353/image",
         "eventName": "Scottish Premiership",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-        "startTime": "2026-12-20 08:30:00 PM"
+        "startTime": "2026-12-20 21:30 WIB",
+        "endTime": "2026-12-20 23:30 WIB",
+        "startTimeEpochMs": 1797777000000,
+        "endTimeEpochMs": 1797784200000
       },
       "streams": [
         {
@@ -2795,7 +3092,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2830/image",
         "eventName": "LaLiga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-20 07:00:00 PM"
+        "startTime": "2026-12-20 20:00 WIB",
+        "endTime": "2026-12-20 22:00 WIB",
+        "startTimeEpochMs": 1797771600000,
+        "endTimeEpochMs": 1797778800000
       },
       "streams": [
         {
@@ -2848,7 +3148,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/1658/image",
         "eventName": "Coupe de France",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "2026-12-20 07:45:00 PM"
+        "startTime": "2026-12-20 20:45 WIB",
+        "endTime": "2026-12-20 22:45 WIB",
+        "startTimeEpochMs": 1797774300000,
+        "endTimeEpochMs": 1797781500000
       },
       "streams": [
         {
@@ -2871,7 +3174,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/5138/image",
         "eventName": "Trendyol Süper Lig",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "2026-12-20 07:00:00 PM"
+        "startTime": "2026-12-20 20:00 WIB",
+        "endTime": "2026-12-20 22:00 WIB",
+        "startTimeEpochMs": 1797771600000,
+        "endTimeEpochMs": 1797778800000
       },
       "streams": [
         {
@@ -2894,7 +3200,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-20 08:00:00 PM"
+        "startTime": "2026-12-20 21:00 WIB",
+        "endTime": "2026-12-20 23:00 WIB",
+        "startTimeEpochMs": 1797775200000,
+        "endTimeEpochMs": 1797782400000
       },
       "streams": [
         {
@@ -2955,7 +3264,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2851/image",
         "eventName": "LaLiga 2",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-20 09:15:00 PM"
+        "startTime": "2026-12-20 22:15 WIB",
+        "endTime": "2026-12-21 00:15 WIB",
+        "startTimeEpochMs": 1797779700000,
+        "endTimeEpochMs": 1797786900000
       },
       "streams": [
         {
@@ -2978,7 +3290,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2719/image",
         "eventName": "Serie A",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "2026-12-20 08:00:00 PM"
+        "startTime": "2026-12-20 21:00 WIB",
+        "endTime": "2026-12-20 23:00 WIB",
+        "startTimeEpochMs": 1797775200000,
+        "endTimeEpochMs": 1797782400000
       },
       "streams": [
         {
@@ -3055,7 +3370,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/1643/image",
         "eventName": "Coupe de France",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "startTime": "2026-12-20 07:45:00 PM"
+        "startTime": "2026-12-20 20:45 WIB",
+        "endTime": "2026-12-20 22:45 WIB",
+        "startTimeEpochMs": 1797774300000,
+        "endTimeEpochMs": 1797781500000
       },
       "streams": [
         {
@@ -3078,7 +3396,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2729/image",
         "eventName": "Serie A",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "2026-12-20 08:00:00 PM"
+        "startTime": "2026-12-20 21:00 WIB",
+        "endTime": "2026-12-20 23:00 WIB",
+        "startTimeEpochMs": 1797775200000,
+        "endTimeEpochMs": 1797782400000
       },
       "streams": [
         {
@@ -3155,7 +3476,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/66766/image",
         "eventName": "Women's Super League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-        "startTime": "2026-12-20 08:00:00 PM"
+        "startTime": "2026-12-20 21:00 WIB",
+        "endTime": "2026-12-20 23:00 WIB",
+        "startTimeEpochMs": 1797775200000,
+        "endTimeEpochMs": 1797782400000
       },
       "streams": [
         {
@@ -3186,7 +3510,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2557/image",
         "eventName": "2. Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "2026-12-20 06:30:00 PM"
+        "startTime": "2026-12-20 19:30 WIB",
+        "endTime": "2026-12-20 21:30 WIB",
+        "startTimeEpochMs": 1797769800000,
+        "endTimeEpochMs": 1797777000000
       },
       "streams": [
         {
@@ -3211,7 +3538,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2551/image",
         "eventName": "2. Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "2026-12-20 06:30:00 PM"
+        "startTime": "2026-12-20 19:30 WIB",
+        "endTime": "2026-12-20 21:30 WIB",
+        "startTimeEpochMs": 1797769800000,
+        "endTimeEpochMs": 1797777000000
       },
       "streams": [
         {
@@ -3236,7 +3566,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2675/image",
         "eventName": "2. Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "startTime": "2026-12-20 06:30:00 PM"
+        "startTime": "2026-12-20 19:30 WIB",
+        "endTime": "2026-12-20 21:30 WIB",
+        "startTimeEpochMs": 1797769800000,
+        "endTimeEpochMs": 1797777000000
       },
       "streams": [
         {
@@ -3261,7 +3594,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2826/image",
         "eventName": "LaLiga 2",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-20 07:00:00 PM"
+        "startTime": "2026-12-20 20:00 WIB",
+        "endTime": "2026-12-20 22:00 WIB",
+        "startTimeEpochMs": 1797771600000,
+        "endTimeEpochMs": 1797778800000
       },
       "streams": [
         {
@@ -3286,7 +3622,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2830/image",
         "eventName": "LaLiga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-20 07:00:00 PM"
+        "startTime": "2026-12-20 20:00 WIB",
+        "endTime": "2026-12-20 22:00 WIB",
+        "startTimeEpochMs": 1797771600000,
+        "endTimeEpochMs": 1797778800000
       },
       "streams": [
         {
@@ -3327,7 +3666,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/5138/image",
         "eventName": "Trendyol Süper Lig",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "2026-12-20 07:00:00 PM"
+        "startTime": "2026-12-20 20:00 WIB",
+        "endTime": "2026-12-20 22:00 WIB",
+        "startTimeEpochMs": 1797771600000,
+        "endTimeEpochMs": 1797778800000
       },
       "streams": []
     },
@@ -3343,7 +3685,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2955/image",
         "eventName": "VriendenLoterij Eredivisie",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-20 07:30:00 PM"
+        "startTime": "2026-12-20 20:30 WIB",
+        "endTime": "2026-12-20 22:30 WIB",
+        "startTimeEpochMs": 1797773400000,
+        "endTimeEpochMs": 1797780600000
       },
       "streams": [
         {
@@ -3368,7 +3713,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2951/image",
         "eventName": "VriendenLoterij Eredivisie",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-20 07:30:00 PM"
+        "startTime": "2026-12-20 20:30 WIB",
+        "endTime": "2026-12-20 22:30 WIB",
+        "startTimeEpochMs": 1797773400000,
+        "endTimeEpochMs": 1797780600000
       },
       "streams": []
     },
@@ -3384,7 +3732,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/32/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-20 08:00:00 PM"
+        "startTime": "2026-12-20 21:00 WIB",
+        "endTime": "2026-12-20 23:00 WIB",
+        "startTimeEpochMs": 1797775200000,
+        "endTimeEpochMs": 1797782400000
       },
       "streams": [
         {
@@ -3409,7 +3760,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/48/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-20 08:00:00 PM"
+        "startTime": "2026-12-20 21:00 WIB",
+        "endTime": "2026-12-20 23:00 WIB",
+        "startTimeEpochMs": 1797775200000,
+        "endTimeEpochMs": 1797782400000
       },
       "streams": [
         {
@@ -3442,7 +3796,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/269199/image",
         "eventName": "Saudi Super Cup",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",
-        "startTime": "2026-12-20 10:00:00 PM"
+        "startTime": "2026-12-20 23:00 WIB",
+        "endTime": "2026-12-21 01:00 WIB",
+        "startTimeEpochMs": 1797782400000,
+        "endTimeEpochMs": 1797789600000
       },
       "streams": [
         {
@@ -3465,7 +3822,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2846/image",
         "eventName": "LaLiga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-20 11:30:00 PM"
+        "startTime": "2026-12-21 00:30 WIB",
+        "endTime": "2026-12-21 02:30 WIB",
+        "startTimeEpochMs": 1797787800000,
+        "endTimeEpochMs": 1797795000000
       },
       "streams": [
         {
@@ -3488,7 +3848,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/4488/image",
         "eventName": "LaLiga 2",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-20 11:30:00 PM"
+        "startTime": "2026-12-21 00:30 WIB",
+        "endTime": "2026-12-21 02:30 WIB",
+        "startTimeEpochMs": 1797787800000,
+        "endTimeEpochMs": 1797795000000
       },
       "streams": [
         {
@@ -3511,7 +3874,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/35/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-20 10:30:00 PM"
+        "startTime": "2026-12-20 23:30 WIB",
+        "endTime": "2026-12-21 01:30 WIB",
+        "startTimeEpochMs": 1797784200000,
+        "endTimeEpochMs": 1797791400000
       },
       "streams": [
         {
@@ -3534,7 +3900,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2714/image",
         "eventName": "Serie A",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "2026-12-21 01:45:00 AM"
+        "startTime": "2026-12-21 02:45 WIB",
+        "endTime": "2026-12-21 04:45 WIB",
+        "startTimeEpochMs": 1797795900000,
+        "endTimeEpochMs": 1797803100000
       },
       "streams": [
         {
@@ -3557,7 +3926,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3064/image",
         "eventName": "Trendyol Süper Lig",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "2026-12-20 10:00:00 PM"
+        "startTime": "2026-12-20 23:00 WIB",
+        "endTime": "2026-12-21 01:00 WIB",
+        "startTimeEpochMs": 1797782400000,
+        "endTimeEpochMs": 1797789600000
       },
       "streams": [
         {
@@ -3580,7 +3952,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/33779/image",
         "eventName": "LaLiga 2",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-21 02:00:00 AM"
+        "startTime": "2026-12-21 03:00 WIB",
+        "endTime": "2026-12-21 05:00 WIB",
+        "startTimeEpochMs": 1797796800000,
+        "endTimeEpochMs": 1797804000000
       },
       "streams": [
         {
@@ -3603,7 +3978,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2829/image",
         "eventName": "LaLiga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-21 02:00:00 AM"
+        "startTime": "2026-12-21 03:00 WIB",
+        "endTime": "2026-12-21 05:00 WIB",
+        "startTimeEpochMs": 1797796800000,
+        "endTimeEpochMs": 1797804000000
       },
       "streams": [
         {
@@ -3626,7 +4004,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3007/image",
         "eventName": "Liga Portugal Betclic",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "startTime": "2026-12-21 12:00:00 AM"
+        "startTime": "2026-12-21 01:00 WIB",
+        "endTime": "2026-12-21 03:00 WIB",
+        "startTimeEpochMs": 1797789600000,
+        "endTimeEpochMs": 1797796800000
       },
       "streams": [
         {
@@ -3649,7 +4030,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2953/image",
         "eventName": "VriendenLoterij Eredivisie",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-20 09:45:00 PM"
+        "startTime": "2026-12-20 22:45 WIB",
+        "endTime": "2026-12-21 00:45 WIB",
+        "startTimeEpochMs": 1797781500000,
+        "endTimeEpochMs": 1797788700000
       },
       "streams": [
         {
@@ -3672,7 +4056,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2695/image",
         "eventName": "Serie A",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "2026-12-20 11:00:00 PM"
+        "startTime": "2026-12-21 00:00 WIB",
+        "endTime": "2026-12-21 02:00 WIB",
+        "startTimeEpochMs": 1797786000000,
+        "endTimeEpochMs": 1797793200000
       },
       "streams": [
         {
@@ -3695,7 +4082,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2849/image",
         "eventName": "LaLiga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-20 11:30:00 PM"
+        "startTime": "2026-12-21 00:30 WIB",
+        "endTime": "2026-12-21 02:30 WIB",
+        "startTimeEpochMs": 1797787800000,
+        "endTimeEpochMs": 1797795000000
       },
       "streams": [
         {
@@ -3718,7 +4108,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/5966/image",
         "eventName": "A-League Men",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-        "startTime": "2026-12-21 02:00:00 PM"
+        "startTime": "2026-12-21 15:00 WIB",
+        "endTime": "2026-12-21 17:00 WIB",
+        "startTimeEpochMs": 1797840000000,
+        "endTimeEpochMs": 1797847200000
       },
       "streams": [
         {
@@ -3741,7 +4134,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2971/image",
         "eventName": "VriendenLoterij Eredivisie",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-21 01:00:00 AM"
+        "startTime": "2026-12-21 02:00 WIB",
+        "endTime": "2026-12-21 04:00 WIB",
+        "startTimeEpochMs": 1797793200000,
+        "endTimeEpochMs": 1797800400000
       },
       "streams": [
         {
@@ -3764,7 +4160,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3009/image",
         "eventName": "Liga Portugal Betclic",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "startTime": "2026-12-21 02:30:00 AM"
+        "startTime": "2026-12-21 03:30 WIB",
+        "endTime": "2026-12-21 05:30 WIB",
+        "startTimeEpochMs": 1797798600000,
+        "endTimeEpochMs": 1797805800000
       },
       "streams": [
         {
@@ -3787,7 +4186,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2527/image",
         "eventName": "Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-21 12:30:00 AM"
+        "startTime": "2026-12-21 01:30 WIB",
+        "endTime": "2026-12-21 03:30 WIB",
+        "startTimeEpochMs": 1797791400000,
+        "endTimeEpochMs": 1797798600000
       },
       "streams": [
         {
@@ -3810,7 +4212,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2845/image",
         "eventName": "LaLiga 2",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-20 11:30:00 PM"
+        "startTime": "2026-12-21 00:30 WIB",
+        "endTime": "2026-12-21 02:30 WIB",
+        "startTimeEpochMs": 1797787800000,
+        "endTimeEpochMs": 1797795000000
       },
       "streams": [
         {
@@ -3833,7 +4238,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2569/image",
         "eventName": "Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-20 10:30:00 PM"
+        "startTime": "2026-12-20 23:30 WIB",
+        "endTime": "2026-12-21 01:30 WIB",
+        "startTimeEpochMs": 1797784200000,
+        "endTimeEpochMs": 1797791400000
       },
       "streams": [
         {
@@ -3856,7 +4264,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2677/image",
         "eventName": "Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-20 08:30:00 PM"
+        "startTime": "2026-12-20 21:30 WIB",
+        "endTime": "2026-12-20 23:30 WIB",
+        "startTimeEpochMs": 1797777000000,
+        "endTimeEpochMs": 1797784200000
       },
       "streams": [
         {
@@ -3879,7 +4290,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2851/image",
         "eventName": "LaLiga 2",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-20 09:15:00 PM"
+        "startTime": "2026-12-20 22:15 WIB",
+        "endTime": "2026-12-21 00:15 WIB",
+        "startTimeEpochMs": 1797779700000,
+        "endTimeEpochMs": 1797786900000
       },
       "streams": []
     },
@@ -3895,7 +4309,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
         "eventName": "LaLiga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-20 09:15:00 PM"
+        "startTime": "2026-12-20 22:15 WIB",
+        "endTime": "2026-12-21 00:15 WIB",
+        "startTimeEpochMs": 1797779700000,
+        "endTimeEpochMs": 1797786900000
       },
       "streams": []
     },
@@ -3911,7 +4328,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2953/image",
         "eventName": "VriendenLoterij Eredivisie",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-20 09:45:00 PM"
+        "startTime": "2026-12-20 22:45 WIB",
+        "endTime": "2026-12-21 00:45 WIB",
+        "startTimeEpochMs": 1797781500000,
+        "endTimeEpochMs": 1797788700000
       },
       "streams": []
     },
@@ -3927,7 +4347,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3064/image",
         "eventName": "Trendyol Süper Lig",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "2026-12-20 10:00:00 PM"
+        "startTime": "2026-12-20 23:00 WIB",
+        "endTime": "2026-12-21 01:00 WIB",
+        "startTimeEpochMs": 1797782400000,
+        "endTimeEpochMs": 1797789600000
       },
       "streams": []
     },
@@ -3943,7 +4366,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2569/image",
         "eventName": "Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-20 10:30:00 PM"
+        "startTime": "2026-12-20 23:30 WIB",
+        "endTime": "2026-12-21 01:30 WIB",
+        "startTimeEpochMs": 1797784200000,
+        "endTimeEpochMs": 1797791400000
       },
       "streams": []
     },
@@ -3959,7 +4385,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/35/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "2026-12-20 10:30:00 PM"
+        "startTime": "2026-12-20 23:30 WIB",
+        "endTime": "2026-12-21 01:30 WIB",
+        "startTimeEpochMs": 1797784200000,
+        "endTimeEpochMs": 1797791400000
       },
       "streams": []
     },
@@ -3975,7 +4404,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2846/image",
         "eventName": "LaLiga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-20 11:30:00 PM"
+        "startTime": "2026-12-21 00:30 WIB",
+        "endTime": "2026-12-21 02:30 WIB",
+        "startTimeEpochMs": 1797787800000,
+        "endTimeEpochMs": 1797795000000
       },
       "streams": []
     },
@@ -3991,7 +4423,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/4488/image",
         "eventName": "LaLiga 2",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-20 11:30:00 PM"
+        "startTime": "2026-12-21 00:30 WIB",
+        "endTime": "2026-12-21 02:30 WIB",
+        "startTimeEpochMs": 1797787800000,
+        "endTimeEpochMs": 1797795000000
       },
       "streams": []
     },
@@ -4007,7 +4442,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2849/image",
         "eventName": "LaLiga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-20 11:30:00 PM"
+        "startTime": "2026-12-21 00:30 WIB",
+        "endTime": "2026-12-21 02:30 WIB",
+        "startTimeEpochMs": 1797787800000,
+        "endTimeEpochMs": 1797795000000
       },
       "streams": []
     },
@@ -4023,7 +4461,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2845/image",
         "eventName": "LaLiga 2",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-20 11:30:00 PM"
+        "startTime": "2026-12-21 00:30 WIB",
+        "endTime": "2026-12-21 02:30 WIB",
+        "startTimeEpochMs": 1797787800000,
+        "endTimeEpochMs": 1797795000000
       },
       "streams": []
     },
@@ -4039,7 +4480,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2527/image",
         "eventName": "Bundesliga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-21 12:30:00 AM"
+        "startTime": "2026-12-21 01:30 WIB",
+        "endTime": "2026-12-21 03:30 WIB",
+        "startTimeEpochMs": 1797791400000,
+        "endTimeEpochMs": 1797798600000
       },
       "streams": []
     },
@@ -4055,7 +4499,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2971/image",
         "eventName": "VriendenLoterij Eredivisie",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-21 01:00:00 AM"
+        "startTime": "2026-12-21 02:00 WIB",
+        "endTime": "2026-12-21 04:00 WIB",
+        "startTimeEpochMs": 1797793200000,
+        "endTimeEpochMs": 1797800400000
       },
       "streams": []
     },
@@ -4071,7 +4518,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2714/image",
         "eventName": "Serie A",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "2026-12-21 01:45:00 AM"
+        "startTime": "2026-12-21 02:45 WIB",
+        "endTime": "2026-12-21 04:45 WIB",
+        "startTimeEpochMs": 1797795900000,
+        "endTimeEpochMs": 1797803100000
       },
       "streams": []
     },
@@ -4087,7 +4537,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/33779/image",
         "eventName": "LaLiga 2",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "2026-12-21 02:00:00 AM"
+        "startTime": "2026-12-21 03:00 WIB",
+        "endTime": "2026-12-21 05:00 WIB",
+        "startTimeEpochMs": 1797796800000,
+        "endTimeEpochMs": 1797804000000
       },
       "streams": []
     },
@@ -4103,7 +4556,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2829/image",
         "eventName": "LaLiga",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "2026-12-21 02:00:00 AM"
+        "startTime": "2026-12-21 03:00 WIB",
+        "endTime": "2026-12-21 05:00 WIB",
+        "startTimeEpochMs": 1797796800000,
+        "endTimeEpochMs": 1797804000000
       },
       "streams": []
     },
@@ -4119,7 +4575,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2352/image",
         "eventName": "Scottish Premiership",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-        "startTime": "2026-12-20 06:00:00 PM"
+        "startTime": "2026-12-20 19:00 WIB",
+        "endTime": "2026-12-20 21:00 WIB",
+        "startTimeEpochMs": 1797768000000,
+        "endTimeEpochMs": 1797775200000
       },
       "streams": [
         {
@@ -4158,7 +4617,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2934/image",
         "eventName": "A-League Men",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-        "startTime": "2026-12-20 02:00:00 PM"
+        "startTime": "2026-12-20 15:00 WIB",
+        "endTime": "2026-12-20 17:00 WIB",
+        "startTimeEpochMs": 1797753600000,
+        "endTimeEpochMs": 1797760800000
       },
       "streams": [
         {
@@ -4183,7 +4645,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
         "eventName": "Bundesliga Conference",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "startTime": "2026-12-19 08:25:00 PM"
+        "startTime": "2026-12-19 21:25 WIB",
+        "endTime": "2026-12-19 23:25 WIB",
+        "startTimeEpochMs": 1797690300000,
+        "endTimeEpochMs": 1797697500000
       },
       "streams": [
         {
@@ -4216,7 +4681,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/26243/image",
         "eventName": "Women's Super League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-        "startTime": "2026-12-20 06:00:00 PM"
+        "startTime": "2026-12-20 19:00 WIB",
+        "endTime": "2026-12-20 21:00 WIB",
+        "startTimeEpochMs": 1797768000000,
+        "endTimeEpochMs": 1797775200000
       },
       "streams": [
         {
@@ -4247,7 +4715,10 @@
         "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBQuK9f83R-ZR8UuTd9cAuDw0iRlnsA6BktkcSzGtkUarFGjxrwrz87NJ6TgcU5c6uDEYC1rGahGofzkMFFfABHpeLggTOmsG3xQDknM3OjWLgdPBfdDFm0dIEXNUp5tYg_wfLREEuE92_3wUz7Kd-kuJtX8aohww70b_xJA0eGKVVPdPUkdXPTUC-xUA/s1600/1000027519.png",
         "eventName": "EPL GOAL RUSH",
         "event_logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBQuK9f83R-ZR8UuTd9cAuDw0iRlnsA6BktkcSzGtkUarFGjxrwrz87NJ6TgcU5c6uDEYC1rGahGofzkMFFfABHpeLggTOmsG3xQDknM3OjWLgdPBfdDFm0dIEXNUp5tYg_wfLREEuE92_3wUz7Kd-kuJtX8aohww70b_xJA0eGKVVPdPUkdXPTUC-xUA/s1600/1000027519.png",
-        "startTime": "2026-12-05 08:55:00 PM"
+        "startTime": "2026-12-05 21:55 WIB",
+        "endTime": "2026-12-05 23:55 WIB",
+        "startTimeEpochMs": 1796482500000,
+        "endTimeEpochMs": 1796489700000
       },
       "streams": [
         {
@@ -4288,7 +4759,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2685/image",
         "eventName": "Serie A",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "startTime": "2026-12-20 05:30:00 PM"
+        "startTime": "2026-12-20 18:30 WIB",
+        "endTime": "2026-12-20 20:30 WIB",
+        "startTimeEpochMs": 1797766200000,
+        "endTimeEpochMs": 1797773400000
       },
       "streams": [
         {
@@ -4357,7 +4831,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/77629/image",
         "eventName": "Trendyol Süper Lig",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "startTime": "2026-12-20 04:30:00 PM"
+        "startTime": "2026-12-20 17:30 WIB",
+        "endTime": "2026-12-20 19:30 WIB",
+        "startTimeEpochMs": 1797762600000,
+        "endTimeEpochMs": 1797769800000
       },
       "streams": [
         {
@@ -4380,7 +4857,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/36704/image",
         "eventName": "Women's Super League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-        "startTime": "2026-12-20 06:00:00 PM"
+        "startTime": "2026-12-20 19:00 WIB",
+        "endTime": "2026-12-20 21:00 WIB",
+        "startTimeEpochMs": 1797768000000,
+        "endTimeEpochMs": 1797775200000
       },
       "streams": [
         {
@@ -4411,7 +4891,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/2966/image",
         "eventName": "VriendenLoterij Eredivisie",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "startTime": "2026-12-20 05:15:00 PM"
+        "startTime": "2026-12-20 18:15 WIB",
+        "endTime": "2026-12-20 20:15 WIB",
+        "startTimeEpochMs": 1797765300000,
+        "endTimeEpochMs": 1797772500000
       },
       "streams": [
         {
@@ -4434,7 +4917,10 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
         "eventName": "UCL Golazo Show",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-        "startTime": "2026-12-17 02:00:00 AM"
+        "startTime": "2026-12-17 03:00 WIB",
+        "endTime": "2026-12-17 05:00 WIB",
+        "startTimeEpochMs": 1797451200000,
+        "endTimeEpochMs": 1797458400000
       },
       "streams": [
         {
