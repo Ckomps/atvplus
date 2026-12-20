@@ -21,6 +21,12 @@ BLOCKED_CHANNEL_NAMES = {
     "low server",
 }
 
+BLOCKED_STATUSES = {
+    "ended",
+    "ft",
+    "finished",
+}
+
 HEADER_KEYS = (
     "http-user-agent",
     "http_user_agent",
@@ -39,6 +45,10 @@ HEADER_KEYS = (
 def is_blocked_channel(channel_name: str) -> bool:
     normalized = re.sub(r"\s+", " ", (channel_name or "").strip().lower())
     return normalized in BLOCKED_CHANNEL_NAMES
+
+
+def is_ended_status(status: str) -> bool:
+    return (status or "").strip().lower() in BLOCKED_STATUSES
 
 
 def _parse_dt_candidates(raw_str: str):
@@ -307,6 +317,7 @@ def main():
 
     matched_manual_keys = set()
     merged = []
+    skipped_ended = 0
 
     for item in items:
         if not isinstance(item, dict):
@@ -322,6 +333,18 @@ def main():
         ).strip()
         key = normalize_key(event_title)
         manual = manual_by_key.get(key)
+
+        raw_status = str(
+            (manual.get("status") if manual else None)
+            or item.get("status")
+            or "UPCOMING"
+        ).strip().upper()
+
+        if is_ended_status(raw_status):
+            if manual:
+                matched_manual_keys.add(key)
+            skipped_ended += 1
+            continue
 
         scraped_streams = normalize_streams(item.get("streams"))
         final_streams = scraped_streams
@@ -345,11 +368,6 @@ def main():
             if manual and isinstance(manual.get("eventInfo"), dict)
             else {}
         )
-        status = str(
-            (manual.get("status") if manual else None)
-            or item.get("status")
-            or "UPCOMING"
-        ).strip().upper()
 
         final_title = (
             (manual.get("title") if manual else None)
@@ -359,7 +377,7 @@ def main():
 
         merged.append(
             {
-                "status": status,
+                "status": raw_status,
                 "Category": "Football",
                 "source": source_tag,
                 "title": final_title,
@@ -371,6 +389,11 @@ def main():
     for key, m in manual_by_key.items():
         if key in matched_manual_keys:
             continue
+        raw_status = str(m.get("status") or "UPCOMING").strip().upper()
+        if is_ended_status(raw_status):
+            skipped_ended += 1
+            continue
+
         info = m.get("eventInfo") if isinstance(m.get("eventInfo"), dict) else {}
         final_title = (
             m.get("title")
@@ -379,7 +402,7 @@ def main():
         )
         merged.append(
             {
-                "status": str(m.get("status") or "UPCOMING").strip().upper(),
+                "status": raw_status,
                 "Category": "Football",
                 "source": "manual_only",
                 "title": final_title,
@@ -389,21 +412,21 @@ def main():
         )
 
     live = [e for e in merged if e["status"] == "LIVE"]
-    ended = [e for e in merged if e["status"] in ("ENDED", "FT", "FINISHED")]
-    upcoming = [e for e in merged if e not in live and e not in ended]
+    upcoming = [e for e in merged if e["status"] != "LIVE"]
 
     output = {
         "updatedAtWib": now_wib.isoformat(),
         "counts": {
             "live": len(live),
             "upcoming": len(upcoming),
-            "ended": len(ended),
+            "ended": 0,
+            "skipped_ended": skipped_ended,
             "total": len(merged),
         },
         "live": live,
         "upcoming": upcoming,
-        "ended": ended,
-        "events": live + upcoming + ended,
+        "ended": [],
+        "events": live + upcoming,
     }
 
     OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
@@ -413,7 +436,7 @@ def main():
     )
     print(
         f"Saved {len(merged)} events "
-        f"(live={len(live)}, upcoming={len(upcoming)}, ended={len(ended)})"
+        f"(live={len(live)}, upcoming={len(upcoming)}, skipped_ended={skipped_ended})"
     )
 
 
