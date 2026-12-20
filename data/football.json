@@ -1,14 +1,14 @@
 {
   "source": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/Sports_data.json",
   "category": "Football",
-  "updatedAtUtc": "2026-12-20T13:07:07.004880+00:00",
-  "updatedAtEpochMs": 1797772027004,
+  "updatedAtUtc": "2026-12-20T14:02:17.137147+00:00",
+  "updatedAtEpochMs": 1797775337137,
   "error": null,
   "counts": {
-    "live": 33,
-    "upcoming": 44,
+    "live": 35,
+    "upcoming": 41,
     "ended": 5,
-    "total": 82
+    "total": 81
   },
   "live": [
     {
@@ -376,36 +376,36 @@
       "priority": 100
     },
     {
+      "id": "football-event-29",
+      "title": "Football Event #29",
+      "category": "Football",
+      "status": "LIVE",
+      "statusLabel": "Live",
+      "posterUrl": null,
+      "streamUrl": null,
+      "startTimeRaw": null,
+      "startTimeEpochMs": 0,
+      "endTimeEpochMs": 0,
+      "autoSwitch": false,
+      "priority": 100
+    },
+    {
+      "id": "football-event-30",
+      "title": "Football Event #30",
+      "category": "Football",
+      "status": "LIVE",
+      "statusLabel": "Live",
+      "posterUrl": null,
+      "streamUrl": null,
+      "startTimeRaw": null,
+      "startTimeEpochMs": 0,
+      "endTimeEpochMs": 0,
+      "autoSwitch": false,
+      "priority": 100
+    },
+    {
       "id": "football-event-31",
       "title": "Football Event #31",
-      "category": "Football",
-      "status": "LIVE",
-      "statusLabel": "Live",
-      "posterUrl": null,
-      "streamUrl": null,
-      "startTimeRaw": null,
-      "startTimeEpochMs": 0,
-      "endTimeEpochMs": 0,
-      "autoSwitch": false,
-      "priority": 100
-    },
-    {
-      "id": "football-event-32",
-      "title": "Football Event #32",
-      "category": "Football",
-      "status": "LIVE",
-      "statusLabel": "Live",
-      "posterUrl": null,
-      "streamUrl": null,
-      "startTimeRaw": null,
-      "startTimeEpochMs": 0,
-      "endTimeEpochMs": 0,
-      "autoSwitch": false,
-      "priority": 100
-    },
-    {
-      "id": "football-event-33",
-      "title": "Football Event #33",
       "category": "Football",
       "status": "LIVE",
       "statusLabel": "Live",
@@ -472,23 +472,37 @@
       "endTimeEpochMs": 0,
       "autoSwitch": false,
       "priority": 100
-    }
-  ],
-  "upcoming": [
+    },
     {
-      "id": "football-event-46",
-      "title": "Football Event #46",
+      "id": "football-event-38",
+      "title": "Football Event #38",
       "category": "Football",
-      "status": "UPCOMING",
-      "statusLabel": "Akan datang",
+      "status": "LIVE",
+      "statusLabel": "Live",
       "posterUrl": null,
       "streamUrl": null,
       "startTimeRaw": null,
       "startTimeEpochMs": 0,
       "endTimeEpochMs": 0,
       "autoSwitch": false,
-      "priority": 50
+      "priority": 100
     },
+    {
+      "id": "football-event-39",
+      "title": "Football Event #39",
+      "category": "Football",
+      "status": "LIVE",
+      "statusLabel": "Live",
+      "posterUrl": null,
+      "streamUrl": null,
+      "startTimeRaw": null,
+      "startTimeEpochMs": 0,
+      "endTimeEpochMs": 0,
+      "autoSwitch": false,
+      "priority": 100
+    }
+  ],
+  "upcoming": [
     {
       "id": "football-event-47",
       "title": "Football Event #47",
@@ -784,8 +798,8 @@
       "priority": 50
     },
     {
-      "id": "football-event-68",
-      "title": "Football Event #68",
+      "id": "football-event-99",
+      "title": "Football Event #99",
       "category": "Football",
       "status": "UPCOMING",
       "statusLabel": "Akan datang",
@@ -798,8 +812,8 @@
       "priority": 50
     },
     {
-      "id": "football-event-69",
-      "title": "Football Event #69",
+      "id": "football-event-100",
+      "title": "Football Event #100",
       "category": "Football",
       "status": "UPCOMING",
       "statusLabel": "Akan datang",
@@ -854,8 +868,8 @@
       "priority": 50
     },
     {
-      "id": "football-event-104",
-      "title": "Football Event #104",
+      "id": "football-event-105",
+      "title": "Football Event #105",
       "category": "Football",
       "status": "UPCOMING",
       "statusLabel": "Akan datang",
@@ -868,8 +882,8 @@
       "priority": 50
     },
     {
-      "id": "football-event-105",
-      "title": "Football Event #105",
+      "id": "football-event-106",
+      "title": "Football Event #106",
       "category": "Football",
       "status": "UPCOMING",
       "statusLabel": "Akan datang",
@@ -994,8 +1008,8 @@
       "priority": 50
     },
     {
-      "id": "football-event-115",
-      "title": "Football Event #115",
+      "id": "football-event-123",
+      "title": "Football Event #123",
       "category": "Football",
       "status": "UPCOMING",
       "statusLabel": "Akan datang",
@@ -1008,8 +1022,8 @@
       "priority": 50
     },
     {
-      "id": "football-event-116",
-      "title": "Football Event #116",
+      "id": "football-event-124",
+      "title": "Football Event #124",
       "category": "Football",
       "status": "UPCOMING",
       "statusLabel": "Akan datang",
@@ -1062,37 +1076,37 @@
       "endTimeEpochMs": 0,
       "autoSwitch": false,
       "priority": 50
-    },
-    {
-      "id": "football-event-128",
-      "title": "Football Event #128",
-      "category": "Football",
-      "status": "UPCOMING",
-      "statusLabel": "Akan datang",
-      "posterUrl": null,
-      "streamUrl": null,
-      "startTimeRaw": null,
-      "startTimeEpochMs": 0,
-      "endTimeEpochMs": 0,
-      "autoSwitch": false,
-      "priority": 50
-    },
-    {
-      "id": "football-event-129",
-      "title": "Football Event #129",
-      "category": "Football",
-      "status": "UPCOMING",
-      "statusLabel": "Akan datang",
-      "posterUrl": null,
-      "streamUrl": null,
-      "startTimeRaw": null,
-      "startTimeEpochMs": 0,
-      "endTimeEpochMs": 0,
-      "autoSwitch": false,
-      "priority": 50
     }
   ],
   "ended": [
+    {
+      "id": "football-event-144",
+      "title": "Football Event #144",
+      "category": "Football",
+      "status": "ENDED",
+      "statusLabel": "Selesai",
+      "posterUrl": null,
+      "streamUrl": null,
+      "startTimeRaw": null,
+      "startTimeEpochMs": 0,
+      "endTimeEpochMs": 0,
+      "autoSwitch": false,
+      "priority": 0
+    },
+    {
+      "id": "football-event-145",
+      "title": "Football Event #145",
+      "category": "Football",
+      "status": "ENDED",
+      "statusLabel": "Selesai",
+      "posterUrl": null,
+      "streamUrl": null,
+      "startTimeRaw": null,
+      "startTimeEpochMs": 0,
+      "endTimeEpochMs": 0,
+      "autoSwitch": false,
+      "priority": 0
+    },
     {
       "id": "football-event-146",
       "title": "Football Event #146",
@@ -1124,34 +1138,6 @@
     {
       "id": "football-event-148",
       "title": "Football Event #148",
-      "category": "Football",
-      "status": "ENDED",
-      "statusLabel": "Selesai",
-      "posterUrl": null,
-      "streamUrl": null,
-      "startTimeRaw": null,
-      "startTimeEpochMs": 0,
-      "endTimeEpochMs": 0,
-      "autoSwitch": false,
-      "priority": 0
-    },
-    {
-      "id": "football-event-149",
-      "title": "Football Event #149",
-      "category": "Football",
-      "status": "ENDED",
-      "statusLabel": "Selesai",
-      "posterUrl": null,
-      "streamUrl": null,
-      "startTimeRaw": null,
-      "startTimeEpochMs": 0,
-      "endTimeEpochMs": 0,
-      "autoSwitch": false,
-      "priority": 0
-    },
-    {
-      "id": "football-event-150",
-      "title": "Football Event #150",
       "category": "Football",
       "status": "ENDED",
       "statusLabel": "Selesai",
@@ -1530,36 +1516,36 @@
       "priority": 100
     },
     {
+      "id": "football-event-29",
+      "title": "Football Event #29",
+      "category": "Football",
+      "status": "LIVE",
+      "statusLabel": "Live",
+      "posterUrl": null,
+      "streamUrl": null,
+      "startTimeRaw": null,
+      "startTimeEpochMs": 0,
+      "endTimeEpochMs": 0,
+      "autoSwitch": false,
+      "priority": 100
+    },
+    {
+      "id": "football-event-30",
+      "title": "Football Event #30",
+      "category": "Football",
+      "status": "LIVE",
+      "statusLabel": "Live",
+      "posterUrl": null,
+      "streamUrl": null,
+      "startTimeRaw": null,
+      "startTimeEpochMs": 0,
+      "endTimeEpochMs": 0,
+      "autoSwitch": false,
+      "priority": 100
+    },
+    {
       "id": "football-event-31",
       "title": "Football Event #31",
-      "category": "Football",
-      "status": "LIVE",
-      "statusLabel": "Live",
-      "posterUrl": null,
-      "streamUrl": null,
-      "startTimeRaw": null,
-      "startTimeEpochMs": 0,
-      "endTimeEpochMs": 0,
-      "autoSwitch": false,
-      "priority": 100
-    },
-    {
-      "id": "football-event-32",
-      "title": "Football Event #32",
-      "category": "Football",
-      "status": "LIVE",
-      "statusLabel": "Live",
-      "posterUrl": null,
-      "streamUrl": null,
-      "startTimeRaw": null,
-      "startTimeEpochMs": 0,
-      "endTimeEpochMs": 0,
-      "autoSwitch": false,
-      "priority": 100
-    },
-    {
-      "id": "football-event-33",
-      "title": "Football Event #33",
       "category": "Football",
       "status": "LIVE",
       "statusLabel": "Live",
@@ -1628,18 +1614,32 @@
       "priority": 100
     },
     {
-      "id": "football-event-46",
-      "title": "Football Event #46",
+      "id": "football-event-38",
+      "title": "Football Event #38",
       "category": "Football",
-      "status": "UPCOMING",
-      "statusLabel": "Akan datang",
+      "status": "LIVE",
+      "statusLabel": "Live",
       "posterUrl": null,
       "streamUrl": null,
       "startTimeRaw": null,
       "startTimeEpochMs": 0,
       "endTimeEpochMs": 0,
       "autoSwitch": false,
-      "priority": 50
+      "priority": 100
+    },
+    {
+      "id": "football-event-39",
+      "title": "Football Event #39",
+      "category": "Football",
+      "status": "LIVE",
+      "statusLabel": "Live",
+      "posterUrl": null,
+      "streamUrl": null,
+      "startTimeRaw": null,
+      "startTimeEpochMs": 0,
+      "endTimeEpochMs": 0,
+      "autoSwitch": false,
+      "priority": 100
     },
     {
       "id": "football-event-47",
@@ -1936,8 +1936,8 @@
       "priority": 50
     },
     {
-      "id": "football-event-68",
-      "title": "Football Event #68",
+      "id": "football-event-99",
+      "title": "Football Event #99",
       "category": "Football",
       "status": "UPCOMING",
       "statusLabel": "Akan datang",
@@ -1950,8 +1950,8 @@
       "priority": 50
     },
     {
-      "id": "football-event-69",
-      "title": "Football Event #69",
+      "id": "football-event-100",
+      "title": "Football Event #100",
       "category": "Football",
       "status": "UPCOMING",
       "statusLabel": "Akan datang",
@@ -2006,8 +2006,8 @@
       "priority": 50
     },
     {
-      "id": "football-event-104",
-      "title": "Football Event #104",
+      "id": "football-event-105",
+      "title": "Football Event #105",
       "category": "Football",
       "status": "UPCOMING",
       "statusLabel": "Akan datang",
@@ -2020,8 +2020,8 @@
       "priority": 50
     },
     {
-      "id": "football-event-105",
-      "title": "Football Event #105",
+      "id": "football-event-106",
+      "title": "Football Event #106",
       "category": "Football",
       "status": "UPCOMING",
       "statusLabel": "Akan datang",
@@ -2146,8 +2146,8 @@
       "priority": 50
     },
     {
-      "id": "football-event-115",
-      "title": "Football Event #115",
+      "id": "football-event-123",
+      "title": "Football Event #123",
       "category": "Football",
       "status": "UPCOMING",
       "statusLabel": "Akan datang",
@@ -2160,8 +2160,8 @@
       "priority": 50
     },
     {
-      "id": "football-event-116",
-      "title": "Football Event #116",
+      "id": "football-event-124",
+      "title": "Football Event #124",
       "category": "Football",
       "status": "UPCOMING",
       "statusLabel": "Akan datang",
@@ -2216,32 +2216,32 @@
       "priority": 50
     },
     {
-      "id": "football-event-128",
-      "title": "Football Event #128",
+      "id": "football-event-144",
+      "title": "Football Event #144",
       "category": "Football",
-      "status": "UPCOMING",
-      "statusLabel": "Akan datang",
+      "status": "ENDED",
+      "statusLabel": "Selesai",
       "posterUrl": null,
       "streamUrl": null,
       "startTimeRaw": null,
       "startTimeEpochMs": 0,
       "endTimeEpochMs": 0,
       "autoSwitch": false,
-      "priority": 50
+      "priority": 0
     },
     {
-      "id": "football-event-129",
-      "title": "Football Event #129",
+      "id": "football-event-145",
+      "title": "Football Event #145",
       "category": "Football",
-      "status": "UPCOMING",
-      "statusLabel": "Akan datang",
+      "status": "ENDED",
+      "statusLabel": "Selesai",
       "posterUrl": null,
       "streamUrl": null,
       "startTimeRaw": null,
       "startTimeEpochMs": 0,
       "endTimeEpochMs": 0,
       "autoSwitch": false,
-      "priority": 50
+      "priority": 0
     },
     {
       "id": "football-event-146",
@@ -2274,34 +2274,6 @@
     {
       "id": "football-event-148",
       "title": "Football Event #148",
-      "category": "Football",
-      "status": "ENDED",
-      "statusLabel": "Selesai",
-      "posterUrl": null,
-      "streamUrl": null,
-      "startTimeRaw": null,
-      "startTimeEpochMs": 0,
-      "endTimeEpochMs": 0,
-      "autoSwitch": false,
-      "priority": 0
-    },
-    {
-      "id": "football-event-149",
-      "title": "Football Event #149",
-      "category": "Football",
-      "status": "ENDED",
-      "statusLabel": "Selesai",
-      "posterUrl": null,
-      "streamUrl": null,
-      "startTimeRaw": null,
-      "startTimeEpochMs": 0,
-      "endTimeEpochMs": 0,
-      "autoSwitch": false,
-      "priority": 0
-    },
-    {
-      "id": "football-event-150",
-      "title": "Football Event #150",
       "category": "Football",
       "status": "ENDED",
       "statusLabel": "Selesai",
