@@ -15,6 +15,12 @@ WIB = datetime.timezone(datetime.timedelta(hours=7))
 SOURCE_TO_WIB_OFFSET = datetime.timedelta(hours=1)
 DEFAULT_DURATION = datetime.timedelta(minutes=120)
 
+BLOCKED_CHANNEL_NAMES = {
+    "hd server",
+    "sd server",
+    "low server",
+}
+
 HEADER_KEYS = (
     "http-user-agent",
     "http_user_agent",
@@ -28,6 +34,11 @@ HEADER_KEYS = (
     "http_origin",
     "origin",
 )
+
+
+def is_blocked_channel(channel_name: str) -> bool:
+    normalized = re.sub(r"\s+", " ", (channel_name or "").strip().lower())
+    return normalized in BLOCKED_CHANNEL_NAMES
 
 
 def _parse_dt_candidates(raw_str: str):
@@ -130,7 +141,9 @@ def has_valid_streams(streams) -> bool:
     if not isinstance(streams, list):
         return False
     return any(
-        isinstance(s, dict) and str(s.get("stream_url") or "").strip()
+        isinstance(s, dict)
+        and str(s.get("stream_url") or "").strip()
+        and not is_blocked_channel(str(s.get("channel_name") or ""))
         for s in streams
     )
 
@@ -139,9 +152,14 @@ def normalize_streams(raw_streams):
     if not isinstance(raw_streams, list):
         return []
     out = []
-    for idx, s in enumerate(raw_streams, start=1):
+    slot = 1
+    for s in raw_streams:
         if not isinstance(s, dict):
             continue
+        channel_name = re.sub(r"\s+", " ", str(s.get("channel_name") or "").strip())
+        if is_blocked_channel(channel_name):
+            continue
+
         url = str(s.get("stream_url") or "").strip()
         if not url:
             continue
@@ -151,11 +169,12 @@ def normalize_streams(raw_streams):
             or detect_stream_type(url)
         )
         entry = {
-            "slot": idx,
-            "channel_name": str(s.get("channel_name") or f"SERVER {idx}").strip(),
+            "slot": slot,
+            "channel_name": channel_name or f"SERVER {slot}",
             "stream_type": stream_type,
             "stream_url": url,
         }
+        slot += 1
 
         kid = str(s.get("kid") or "").strip()
         key = str(s.get("key") or "").strip()
