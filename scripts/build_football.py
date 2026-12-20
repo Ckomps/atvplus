@@ -11,6 +11,13 @@ SOURCE_URL = (
 MANUAL_FILE = Path("data/football_manual.json")
 OUT_FILE = Path("data/football.json")
 
+# Zona waktu WIB (UTC+7)
+WIB = datetime.timezone(datetime.timedelta(hours=7))
+# Sumber terlambat 1 jam dari WIB (berarti sumber = UTC+6), jadi +1 jam untuk menjadi WIB
+SOURCE_TO_WIB_OFFSET = datetime.timedelta(hours=1)
+# Estimasi durasi pertandingan jika endTime tidak ada di sumber (120 menit)
+DEFAULT_DURATION = datetime.timedelta(minutes=120)
+
 HEADER_KEYS = (
     "http-user-agent",
     "http_user_agent",
@@ -24,6 +31,48 @@ HEADER_KEYS = (
     "http_origin",
     "origin",
 )
+
+
+def parse_source_to_wib(raw_str: str):
+    """Parse string waktu sumber (mis. '2026-12-20 07:00:00 PM') dan ubah ke WIB (+1 jam)."""
+    if not raw_str:
+        return None
+    text = str(raw_str).strip()
+    if not text or text.lower() == "null":
+        return None
+
+    # Format umum dari Sports_data.json
+    for fmt in (
+        "%Y-%m-%d %I:%M:%S %p",
+        "%Y-%m-%d %I:%M %p",
+        "%Y-%m-%d %H:%M:%S",
+        "%Y-%m-%d %H:%M",
+        "%d-%m-%Y %I:%M:%S %p",
+        "%d-%m-%Y %H:%M:%S",
+        "%d-%m-%Y %H:%M",
+    ):
+        try:
+            dt_naive = datetime.datetime.strptime(text, fmt)
+            return (dt_naive + SOURCE_TO_WIB_OFFSET).replace(tzinfo=WIB)
+        except ValueError:
+            continue
+
+    # Cadangan jika format ISO
+    try:
+        dt = datetime.datetime.fromisoformat(text.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = (dt + SOURCE_TO_WIB_OFFSET).replace(tzinfo=WIB)
+        else:
+            dt = dt.astimezone(WIB)
+        return dt
+    except ValueError:
+        return None
+
+
+def format_wib(dt):
+    if not dt:
+        return ""
+    return dt.strftime("%Y-%m-%d %H:%M WIB")
 
 
 def normalize_key(text: str) -> str:
@@ -58,9 +107,7 @@ def extract_headers(stream_obj: dict) -> dict:
             val = str(stream_obj[key]).strip()
             if val and val.lower() != "null":
                 normalized_key = key.replace("_", "-")
-                if normalized_key == "referer":
-                    normalized_key = "http-referrer"
-                elif normalized_key == "referrer":
+                if normalized_key in ("referer", "referrer"):
                     normalized_key = "http-referrer"
                 elif normalized_key == "user-agent":
                     normalized_key = "http-user-agent"
@@ -143,8 +190,33 @@ def extract_items(payload):
     return []
 
 
+def build_event_info(base_info: dict, override_info: dict = None) -> dict:
+    src = override_info or {}
+    raw_start = src.get("startTime") or base_info.get("startTime", "")
+    raw_end = src.get("endTime") or base_info.get("endTime", "")
+
+    start_dt = parse_source_to_wib(raw_start)
+    end_dt = parse_source_to_wib(raw_end)
+
+    if start_dt and (not end_dt or end_dt <= start_dt):
+        end_dt = start_dt + DEFAULT_DURATION
+
+    return {
+        "teamA": src.get("teamA") or base_info.get("teamA", ""),
+        "teamB": src.get("teamB") or base_info.get("teamB", ""),
+        "teamAFlag": src.get("teamAFlag") or base_info.get("teamAFlag", ""),
+        "teamBFlag": src.get("teamBFlag") or base_info.get("teamBFlag", ""),
+        "eventName": src.get("eventName") or base_info.get("eventName", ""),
+        "event_logo": src.get("event_logo") or base_info.get("event_logo", ""),
+        "startTime": format_wib(start_dt) if start_dt else raw_start,
+        "endTime": format_wib(end_dt) if end_dt else raw_end,
+        "startTimeEpochMs": int(start_dt.timestamp() * 1000) if start_dt else 0,
+        "endTimeEpochMs": int(end_dt.timestamp() * 1000) if end_dt else 0,
+    }
+
+
 def main():
-    now_dt = datetime.datetime.now(datetime.timezone.utc)
+    now_wib = datetime.datetime.now(WIB)
     req = urllib.request.Request(
         SOURCE_URL,
         headers={
@@ -218,15 +290,7 @@ def main():
                 "Category": "Football",
                 "source": source_tag,
                 "event_name": (manual.get("event_name") if manual else None) or event_name,
-                "eventInfo": {
-                    "teamA": m_info.get("teamA") or info.get("teamA", ""),
-                    "teamB": m_info.get("teamB") or info.get("teamB", ""),
-                    "teamAFlag": m_info.get("teamAFlag") or info.get("teamAFlag", ""),
-                    "teamBFlag": m_info.get("teamBFlag") or info.get("teamBFlag", ""),
-                    "eventName": m_info.get("eventName") or info.get("eventName", ""),
-                    "event_logo": m_info.get("event_logo") or info.get("event_logo", ""),
-                    "startTime": m_info.get("startTime") or info.get("startTime", ""),
-                },
+                "eventInfo": build_event_info(info, m_info),
                 "streams": final_streams,
             }
         )
@@ -242,15 +306,7 @@ def main():
                 "source": "manual_only",
                 "event_name": m.get("event_name")
                 or f"{info.get('teamA', '')} vs {info.get('teamB', '')}",
-                "eventInfo": {
-                    "teamA": info.get("teamA", ""),
-                    "teamB": info.get("teamB", ""),
-                    "teamAFlag": info.get("teamAFlag", ""),
-                    "teamBFlag": info.get("teamBFlag", ""),
-                    "eventName": info.get("eventName", ""),
-                    "event_logo": info.get("event_logo", ""),
-                    "startTime": info.get("startTime", ""),
-                },
+                "eventInfo": build_event_info(info),
                 "streams": normalize_streams(m.get("streams")),
             }
         )
@@ -260,7 +316,7 @@ def main():
     upcoming = [e for e in merged if e not in live and e not in ended]
 
     output = {
-        "updatedAtUtc": now_dt.isoformat(),
+        "updatedAtWib": now_wib.isoformat(),
         "counts": {
             "live": len(live),
             "upcoming": len(upcoming),
