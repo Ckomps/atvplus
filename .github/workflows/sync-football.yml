@@ -21,9 +21,9 @@ jobs:
           python-version: "3.12"
 
       - name: Fetch and filter football events
-        run: python3 ATVPLUS/scripts/build_football.py
+        run: python3 atvplus/scripts/build_football.py
 
-      - name: Commit updated ATVPLUS/data/football.json
+      - name: Commit updated atvplus/data/football.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
