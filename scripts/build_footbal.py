@@ -12,7 +12,7 @@ OUT_FILE = Path("data/football.json")
 
 # Buffer pra-tayang (5 menit sebelum kick-off sudah dianggap LIVE)
 PRE_LIVE_LEAD_MS = 5 * 60 * 1000
-# Estimasi durasi pertandingan sepak bola jika end_time tidak tersedia (120 menit)
+# Estimasi durasi pertandingan jika end_time tidak tersedia (120 menit)
 DEFAULT_DURATION_MS = 120 * 60 * 1000
 
 
@@ -59,7 +59,6 @@ def parse_epoch_ms(raw_value) -> int:
         val = int(text)
         return val * 1000 if val < 10_000_000_000 else val
 
-    # Normalisasi ISO-8601 (misalnya 2026-12-20T14:00:00Z)
     iso_candidate = text.replace("Z", "+00:00")
     try:
         dt = datetime.datetime.fromisoformat(iso_candidate)
@@ -69,7 +68,6 @@ def parse_epoch_ms(raw_value) -> int:
     except ValueError:
         pass
 
-    # Fallback beberapa format tanggal umum
     for fmt in (
         "%Y-%m-%d %H:%M:%S",
         "%Y-%m-%d %H:%M",
@@ -100,7 +98,6 @@ def determine_status(raw_status: str, start_ms: int, end_ms: int, now_ms: int) -
             return "LIVE" if (end_ms == 0 or now_ms <= end_ms) else "ENDED"
         return "UPCOMING"
 
-    # Jika teks status tidak jelas, hitung berdasarkan waktu
     if start_ms > 0:
         effective_end = end_ms if end_ms > start_ms else start_ms + DEFAULT_DURATION_MS
         if now_ms < start_ms - PRE_LIVE_LEAD_MS:
@@ -155,6 +152,95 @@ def main():
         if not title:
             home = first_non_empty(item, ("home_team", "team1", "home"))
             away = first_non_empty(item, ("away_team", "team2", "away"))
-            title = f"{home} vs {away}".strip() if (home or away) else f"Football Event #{idx + 1}"
+            title = (
+                f"{home} vs {away}".strip()
+                if (home or away)
+                else f"Football Event #{idx + 1}"
+            )
 
-        event_id = first_non_empty(item, ("id", "event_id", "match_id"))
+        event_id = first_non_empty(item, ("id", "event_id", "match_id")) or slug_id(
+            title, idx + 1
+        )
+        league = first_non_empty(item, ("league", "tournament", "competition"))
+        poster_url = (
+            first_non_empty(item, ("poster", "posterUrl", "thumbnail", "image", "logo"))
+            or None
+        )
+        stream_url = (
+            first_non_empty(item, ("stream_url", "streamUrl", "url", "link", "m3u8"))
+            or None
+        )
+
+        raw_start = first_non_empty(
+            item, ("start_time", "startTime", "time", "date", "timestamp")
+        )
+        raw_end = first_non_empty(item, ("end_time", "endTime"))
+        start_ms = parse_epoch_ms(raw_start)
+        end_ms = parse_epoch_ms(raw_end)
+        if start_ms > 0 and end_ms <= start_ms:
+            end_ms = start_ms + DEFAULT_DURATION_MS
+
+        raw_status = first_non_empty(item, ("status", "state", "live_status"))
+        status = determine_status(raw_status, start_ms, end_ms, now_ms)
+
+        normalized = {
+            "id": event_id,
+            "title": title,
+            "category": "football",
+            "league": league or None,
+            "status": status,
+            "statusLabel": status_label_id(status),
+            "posterUrl": poster_url,
+            "streamUrl": stream_url,
+            "startTimeRaw": raw_start or None,
+            "startTimeEpochMs": start_ms,
+            "endTimeEpochMs": end_ms,
+            "autoSwitch": status == "LIVE" and bool(stream_url),
+            "priority": 100 if status == "LIVE" else 50 if status == "UPCOMING" else 0,
+        }
+
+        all_events.append(normalized)
+        if status == "LIVE":
+            live_list.append(normalized)
+        elif status == "UPCOMING":
+            upcoming_list.append(normalized)
+        else:
+            ended_list.append(normalized)
+
+    upcoming_list.sort(
+        key=lambda x: x["startTimeEpochMs"]
+        if x["startTimeEpochMs"] > 0
+        else 9_999_999_999_999
+    )
+    ended_list.sort(key=lambda x: x["startTimeEpochMs"], reverse=True)
+
+    output = {
+        "source": SOURCE_URL,
+        "category": "football",
+        "updatedAtUtc": now_dt.isoformat(),
+        "updatedAtEpochMs": now_ms,
+        "counts": {
+            "live": len(live_list),
+            "upcoming": len(upcoming_list),
+            "ended": len(ended_list),
+            "total": len(all_events),
+        },
+        "live": live_list,
+        "upcoming": upcoming_list,
+        "ended": ended_list,
+        "events": live_list + upcoming_list + ended_list,
+    }
+
+    OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
+    OUT_FILE.write_text(
+        json.dumps(output, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+    print(
+        f"Saved {len(all_events)} events -> "
+        f"Live: {len(live_list)}, Akan datang: {len(upcoming_list)}, Selesai: {len(ended_list)}"
+    )
+
+
+if __name__ == "__main__":
+    main()
