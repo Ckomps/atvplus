@@ -27,7 +27,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add ATVPLUS/data/football.json
+          git add atvplus/data/football.json
           git diff --cached --quiet || (
             git commit -m "chore: update football events" &&
             git push
